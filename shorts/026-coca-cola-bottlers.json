@@ -1,0 +1,201 @@
+{
+ "format": "short",
+ "speed": 1.05,
+ "music": {
+  "file": "assets/music/empty-street-static.mp3",
+  "db": -22,
+  "duck_db": 4
+ },
+ "playbook": "paradox",
+ "ab": "B",
+ "cover_ms": 1500,
+ "post_slot": "12:30",
+ "review_fix": "Nov 28 review: still no new Studio data (snapshot Nov 23, 5 days stale) and nothing has published since Nov 23 (November Metricool cap), so no new cause; the open rules apply, led by rule 11 (017 + 018: two-number headlines lost 65-68% in the swipe). 026 copies 009's best-viewed 'X isn't really a Y' reversal as a plain no-number headline COKE DOESN'T / BOTTLE COKE over the exact US Coca-Cola 12-pack wall on black (rules 7 + 11), line 1 is the 8-word claim with no setup (rule 2), a brand money-engine reversal every US viewer knows (rule 10), the only percentage sits in a donut late in the video, about 34 s (rule 9). Paradox format (024 Paradox, 025 Story), proof card (025 had none), a visual order unlike 024/025 (nodes, archival sign, proof, donut; no ticker or people grid).",
+ "title": "How Does Coca-Cola Actually Make Money?",
+ "description": "Coca-Cola mostly sells syrup: independent bottlers make, ship and stock the drinks, and in 1899 Coke's owner sold the bottling rights for one dollar.\n#cocacola #coke #business #shorts\n\nSources: The Coca-Cola Company Form 10-K for 2024 (Feb 2025); Coca-Cola, The Coca-Cola System (coca-colacompany.com, 2026); Coca-Cola fourth quarter and full year 2025 results (Feb 10, 2026) via Business Wire; Tennessee Encyclopedia, Coca-Cola Bottling Company; Wikipedia (Benjamin Thomas; Fixed price of Coca-Cola from 1886 to 1959)\nPhotos: JeepersMedia (Mike Mozart), Dominic's pics, nick.amoscato, vwb5 (CC BY 2.0, Flickr)",
+ "tags": [
+  "how does coca-cola make money",
+  "coca-cola business model",
+  "coca-cola bottlers",
+  "coca-cola syrup",
+  "coke bottling rights one dollar",
+  "coca-cola history",
+  "business explained"
+ ],
+ "highlight_words": [
+  "syrup",
+  "dollar",
+  "brand"
+ ],
+ "first_comment": "Be honest: Coke from a glass bottle, a can, or the fountain? Which one tastes best? 🥤",
+ "scenes": [
+  {
+   "say": "Coca-Cola doesn't bottle most of its own Coke.",
+   "visual": {
+    "type": "photo_hook",
+    "file": "assets/photos/coke-hook.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "pan": 0.0,
+    "lines": [
+     "COKE DOESN'T",
+     "BOTTLE COKE"
+    ],
+    "highlight": [
+     "BOTTLE"
+    ],
+    "scale": 0.112,
+    "y": 0.13
+   },
+   "source": "Coca-Cola 2024 10-K, Item 1: 'Most of our branded beverage products are prepared, packaged, distributed and sold by independent bottling partners.' coca-colacompany.com, The Coca-Cola System (2026): 'The Coca-Cola Company does not own, manage or control most local bottling companies.'"
+  },
+  {
+   "say": "Yet its drinks get served {2.2 billion|two point two billion} times a day.",
+   "visual": {
+    "type": "broll",
+    "file": "assets/photos/coke-truck-dim.jpg",
+    "focus": [
+     0.22,
+     0.5
+    ]
+   },
+   "cues": [
+    {
+     "at": "2.2",
+     "type": "bigword",
+     "text": "2.2B",
+     "color": "good"
+    }
+   ],
+   "source": "Coca-Cola 2024 10-K: consumers enjoy finished beverages bearing its trademarks 'at a rate of 2.2 billion servings each day'. coca-colacompany.com, The Coca-Cola System (2026): '2.2 B Servings delivered each day.'"
+  },
+  {
+   "say": "So how does Coke make money?",
+   "visual": {
+    "type": "statement",
+    "lines": [
+     "HOW DOES COKE",
+     "MAKE MONEY?"
+    ],
+    "highlight": [
+     "money"
+    ],
+    "scale": 0.09
+   },
+   "source": "Question beat (Paradox format)."
+  },
+  {
+   "say": "It sells syrup. Bottlers do the rest: the plants, the trucks, the shelves.",
+   "visual": {
+    "type": "nodes",
+    "center": {
+     "emoji": "🥤",
+     "label": "syrup"
+    },
+    "nodes": [
+     {
+      "emoji": "🏭",
+      "label": "plants"
+     },
+     {
+      "emoji": "🚚",
+      "label": "trucks"
+     },
+     {
+      "emoji": "🛒",
+      "label": "shelves",
+      "hot": true
+     }
+    ]
+   },
+   "source": "Coca-Cola 2024 10-K: 'Our concentrate operations typically generate net operating revenues by selling beverage concentrates' (and beverage bases and syrups) to authorized bottling operations; bottling partners prepare, package, distribute and sell. coca-colacompany.com (2026): 'First, we create the concentrates and syrups for our drinks'; bottlers 'mix, bottle and package the final beverages, then work with local businesses to get those drinks to you'; 950+ production facilities run by 200+ bottling partners."
+  },
+  {
+   "say": "Funny thing is, in {1899|eighteen ninety nine}, Coke's owner sold the bottling rights for {$1|one dollar}.",
+   "visual": {
+    "type": "broll",
+    "file": "assets/photos/coke-inbottles-pad.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "archival": true
+   },
+   "cues": [
+    {
+     "at": "$1",
+     "type": "bigword",
+     "text": "$1",
+     "color": "good"
+    }
+   ],
+   "source": "Wikipedia, Benjamin Thomas (industrialist): Candler 'sold the rights to bottle Coca-Cola in the United States to Thomas and Whitehead for one dollar.' Wikipedia, Fixed price of Coca-Cola: 'Candler sold the rights to the two lawyers for one dollar'. Tennessee Encyclopedia: 'the bottling franchise rights Candler had sold in 1899 for one dollar'; July 21, 1899 agreement with Asa Candler, president (and owner) of the Coca-Cola Company. Photo is a vintage 'Drink Coca-Cola in Bottles' sign (archival look), not the 1899 contract."
+  },
+  {
+   "say": "Its own annual report says most of its drinks come from independent bottlers.",
+   "visual": {
+    "type": "proof",
+    "kicker": "Coca-Cola, 2024 annual report",
+    "quote": "Most of our branded beverage products are prepared, packaged, distributed and sold by independent bottling partners.",
+    "highlight": "independent bottling partners",
+    "hl_at": 2.4
+   },
+   "source": "Coca-Cola Form 10-K for fiscal 2024 (filed Feb 2025), Item 1, Investments in Bottling Operations: 'Most of our branded beverage products are prepared, packaged, distributed and sold by independent bottling partners.' (verbatim, 15 words)."
+  },
+  {
+   "say": "Coke keeps the high-margin part: the recipe and the brand.",
+   "visual": {
+    "type": "broll",
+    "file": "assets/photos/coke-glass.jpg",
+    "focus": [
+     0.3,
+     0.5
+    ]
+   },
+   "cues": [
+    {
+     "at": "brand",
+     "type": "emoji",
+     "text": "💰",
+     "x": 0.5,
+     "y": 0.66,
+     "w": 0.26,
+     "rot": -6
+    }
+   ],
+   "source": "Coca-Cola 2024 10-K: 'Generally, finished product operations generate higher net operating revenues but lower gross profit margins than concentrate operations.' coca-colacompany.com (2026): the company creates the concentrates and syrups and 'we shape the marketing that brings these drinks to life.'"
+  },
+  {
+   "say": "Last year, nearly {29¢|twenty nine cents} of every dollar was operating profit.",
+   "visual": {
+    "type": "donut",
+    "value": 29,
+    "color": "good",
+    "caption": "of every $1 = operating profit"
+   },
+   "source": "Coca-Cola Q4 and full year 2025 results, Feb 10 2026 (investors.coca-colacompany.com; Business Wire via FinancialContent): 'For the full year, operating margin was 28.7% versus 21.2% in the prior year'; net revenues $47.9 billion. 28.7% = nearly 29 cents per $1."
+  },
+  {
+   "say": "So next time you crack open a Coke, remember:",
+   "visual": {
+    "type": "broll",
+    "file": "assets/photos/coke-can.jpg",
+    "focus": [
+     0.37,
+     0.5
+    ]
+   },
+   "cues": [
+    {
+     "at": "open",
+     "type": "follow",
+     "x": 0.5,
+     "y": 0.6
+    }
+   ],
+   "source": "Loop line into the hook ('So next time you crack open a Coke, remember: / Coca-Cola doesn't bottle most of its own Coke')."
+  }
+ ]
+}

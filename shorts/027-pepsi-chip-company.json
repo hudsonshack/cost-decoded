@@ -1,0 +1,225 @@
+{
+ "format": "short",
+ "speed": 1.05,
+ "music": {
+  "file": "assets/music/empty-street-static.mp3",
+  "db": -22,
+  "duck_db": 4
+ },
+ "playbook": "story",
+ "ab": "B",
+ "cover_ms": 1500,
+ "post_slot": "17:00",
+ "review_fix": "Nov 29 review: no new Studio data since Nov 23 and nothing has published since (Metricool cap), so no new cause; the open rules apply, led by rule 11 (017 + 018: two-number headlines lost 65-68% in the swipe) and 009's best-viewed 'X isn't really a Y' reversal. 027 opens on a plain no-number reversal headline PEPSI IS A / CHIP COMPANY over the exact US Pepsi 12-pack on black (rules 7 + 11), line 1 is the 6-word claim with no setup (rule 2), brand money-engine reversal (rule 10), the only comparison sits in a chart that reveals on its line's first word, about 33 s (rule 9). Story format (025 Story, 026 Paradox), no proof card (026 had one), a visual order unlike 026 (ticker, archival, statement, compare_bars; no nodes or donut).",
+ "title": "Does Pepsi Make More Money From Chips Than Soda?",
+ "description": "PepsiCo got 58% of its 2025 sales from foods like Lay's, Doritos and Cheetos, and in 2024 its North American snacks earned nearly three times the operating profit of its North American drinks.\n#pepsi #doritos #business #shorts\n\nSources: PepsiCo 2025 Form 10-K (Feb 3, 2026); PepsiCo fourth quarter and full year 2025 results (Feb 3, 2026); The Strategy Story, PepsiCo business model 2026; PepsiCo CAGNY 2026 presentation summary (Quartr, Feb 18, 2026); PepsiCo newsroom, How Lay's grew from a small business into a global brand (Jul 3, 2026); Wikipedia (Frito-Lay; Donald M. Kendall)\nPhotos: JeepersMedia (Mike Mozart), Fraser Mummery (CC BY 2.0, Flickr)",
+ "tags": [
+  "pepsi",
+  "pepsico",
+  "how does pepsi make money",
+  "pepsi chips",
+  "frito-lay",
+  "pepsico business model",
+  "doritos",
+  "business explained"
+ ],
+ "highlight_words": [
+  "chip",
+  "chips",
+  "won"
+ ],
+ "first_comment": "Be honest: if you could only keep one, Doritos or Pepsi? 🥤",
+ "scenes": [
+  {
+   "say": "Pepsi is really a chip company.",
+   "visual": {
+    "type": "photo_hook",
+    "file": "assets/photos/pep-hook.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "pan": 0.0,
+    "lines": [
+     "PEPSI IS A",
+     "CHIP COMPANY"
+    ],
+    "highlight": [
+     "CHIP"
+    ],
+    "scale": 0.105,
+    "y": 0.13
+   },
+   "source": "Point of view supported by scenes 3 and 7: PepsiCo 2025 10-K revenue disaggregation (convenient foods 58% of net revenue) and segment operating profit (PFNA $6,619M vs PBNA $2,302M in 2024)."
+  },
+  {
+   "say": "Lay's, Doritos, Cheetos, Tostitos. Pepsi owns all of them.",
+   "visual": {
+    "type": "broll",
+    "file": "assets/photos/pep-display.jpg",
+    "focus": [
+     0.55,
+     0.5
+    ]
+   },
+   "cues": [
+    {
+     "at": "owns",
+     "type": "emoji",
+     "text": "👀",
+     "x": 0.5,
+     "y": 0.64,
+     "w": 0.26,
+     "rot": -6
+    }
+   ],
+   "source": "PepsiCo newsroom Jul 3 2026 (Lay's is a PepsiCo brand; Frito-Lay merged with Pepsi-Cola in 1965); Wikipedia Frito-Lay (Frito-Lay, a PepsiCo subsidiary, makes Lay's, Doritos, Cheetos, Tostitos)."
+  },
+  {
+   "say": "{58%|Fifty eight percent} of its sales last year came from food, not drinks.",
+   "visual": {
+    "type": "ticker",
+    "from": 0,
+    "to": 58,
+    "suffix": "%",
+    "count_at": 0.05,
+    "count_dur": 1.3,
+    "color": "good",
+    "label_top": "PepsiCo sales, 2025",
+    "lines": [
+     "food, not drinks"
+    ],
+    "highlight": [
+     "food"
+    ]
+   },
+   "source": "PepsiCo 2025 Form 10-K, disaggregation of net revenue: beverages 42%, convenient foods 58% (2025). The Strategy Story (citing the 10-K): 'In 2025, beverages represented 42% of consolidated net revenue while convenient foods represented 58%.' Quartr CAGNY 2026 summary: '$94B net revenue ... with 58% from convenient foods and 42% from beverages.'"
+  },
+  {
+   "say": "It started in {1965|nineteen sixty five}, when Pepsi-Cola merged with Frito-Lay.",
+   "visual": {
+    "type": "broll",
+    "file": "assets/photos/pep-sign.jpg",
+    "focus": [
+     0.45,
+     0.5
+    ],
+    "archival": true
+   },
+   "cues": [
+    {
+     "at": "1965",
+     "type": "bigword",
+     "text": "1965",
+     "color": "text"
+    }
+   ],
+   "source": "PepsiCo newsroom Jul 3 2026: 'In 1965, Frito-Lay, Inc. merged with Pepsi-Cola to form PepsiCo'. Wikipedia Frito-Lay: 'On June 8, 1965, the merger of Frito-Lay and Pepsi-Cola Company was approved by shareholders of both companies, and a new company called PepsiCo, Inc. was formed.' Photo is the old Pepsi-Cola sign in Long Island City (archival look), not tied to 1965."
+  },
+  {
+   "say": "The idea: sell the salty snacks next to the soda.",
+   "visual": {
+    "type": "broll",
+    "file": "assets/photos/pep-cheetos.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cues": [
+    {
+     "at": "next",
+     "type": "emoji",
+     "text": "🥤",
+     "x": 0.5,
+     "y": 0.6,
+     "w": 0.28,
+     "rot": 6
+    }
+   ],
+   "source": "Wikipedia Frito-Lay: 'PepsiCo had envisioned marketing Frito-Lay snacks alongside Pepsi-Cola soft drinks', with Kendall's summary 'Potato chips make you thirsty; Pepsi satisfies thirst' (Forbes, 1968). Narration paraphrases the plan, no quote."
+  },
+  {
+   "say": "But here's the interesting part: the chips won.",
+   "visual": {
+    "type": "statement",
+    "lines": [
+     "THE CHIPS",
+     "WON"
+    ],
+    "highlight": [
+     "won"
+    ],
+    "scale": 0.11
+   },
+   "source": "Scenes 3 and 7 (food is 58% of sales; snacks out-earn drinks in North America)."
+  },
+  {
+   "say": "Snacks made {$6.6B|six point six billion} in North American operating profit in {2024|twenty twenty four}. Drinks? Just {$2.3B|two point three}.",
+   "visual": {
+    "type": "compare_bars",
+    "title": "PepsiCo North America profit, 2024",
+    "reveal_at": [
+     "Snacks",
+     "Drinks"
+    ],
+    "prefix": "$",
+    "suffix": "B",
+    "decimals": 1,
+    "items": [
+     {
+      "label": "Snacks",
+      "value": 6.6,
+      "color": "good"
+     },
+     {
+      "label": "Drinks",
+      "value": 2.3,
+      "color": "text"
+     }
+    ]
+   },
+   "source": "PepsiCo 2025 Form 10-K, MD&A operating profit table (2024 comparatives): PFNA $6,619M, PBNA $2,302M. The Strategy Story: PFNA 'Segment operating profit was $6.173 billion, down from $6.619 billion in 2024'; PBNA 'fell sharply to $1.089 billion from $2.302 billion'. Consistent with the Q4 2025 release's reported changes (PFNA -7%, PBNA -53%). 2024 is used because 2025 PBNA profit includes a one-time Rockstar impairment that would exaggerate the gap."
+  },
+  {
+   "say": "Nearly three times more, from bags of chips.",
+   "visual": {
+    "type": "broll",
+    "file": "assets/photos/pep-truck.jpg",
+    "focus": [
+     0.6,
+     0.5
+    ]
+   },
+   "cues": [
+    {
+     "at": "three",
+     "type": "bigword",
+     "text": "3X",
+     "color": "good"
+    }
+   ],
+   "source": "6,619 / 2,302 = 2.88 (2025 10-K, 2024 comparatives)."
+  },
+  {
+   "say": "The soda gets the name. The chips pay the bills. Which is exactly why",
+   "visual": {
+    "type": "broll",
+    "file": "assets/photos/pep-lays.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cues": [
+    {
+     "at": "exactly",
+     "type": "follow",
+     "x": 0.5,
+     "y": 0.6
+    }
+   ],
+   "source": "Point of view from scenes 3 and 7. Loop line into the hook ('Which is exactly why / Pepsi is really a chip company')."
+  }
+ ]
+}

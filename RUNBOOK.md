@@ -134,7 +134,7 @@ Hudson can't create a Google API key, so the direct-API route (`youtube_api.py`)
 2. **Mac upload** (for anything over the Metricool cap): write the MP4s and a `schedule.txt` (title, description, tags, publish time per file) into the connected Mac folder `Cost Decoded/upload-queue`, then use computer control to open YouTube Studio in Chrome, upload the batch, fill each title and description, and set "Schedule" with the publish time. Needs the MacBook awake and the Claude desktop app open; if it isn't reachable, leave the files in the queue and tell Hudson in the report.
 
 After scheduling, by any route:
-- Add or update a 15-minute event in Hudson's Notion Calendar (Google account thehudsonshack@gmail.com, primary calendar) for every scheduled post: title "🎬 Cost Decoded Short: <title>" (or "Video" for long-form), description with status, file name and which route posted it. If a planned event's topic changed, update that event instead of adding a duplicate.
+- Do NOT add anything to Hudson's Notion Calendar (or any calendar). Hudson asked on Nov 29, 2026 to keep Cost Decoded and anything fully automated off his calendar. Metricool's planner and the stats sheet are the record of what's scheduled.
 - Delete media files older than 30 days that are already published.
 
 ## Analytics

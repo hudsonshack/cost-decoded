@@ -30,6 +30,7 @@ Append weekly findings from analytics here.
 - Nov 28 run (14:45 ET, Saturday): nothing has posted since 018 (Nov 23); Metricool shows the Dec 1-7 backlog (019-v2 to 025) pending. Nov 29-30 stay empty (November cap 20 of 20, worst case). New Short 026 Coca-Cola bottlers scheduled Dec 8 12:30 (uuid 3863640779480188419, YouTube only, auto-publish, cover 1500 ms, media at commit b473fd3). DECEMBER count: 8 of 20 scheduled (Dec 1-8).
 - Nov 29 run (14:45 ET, Sunday): nothing has posted since 018 (Nov 23); Metricool shows the Dec 1-8 backlog (019-v2 to 026) pending. Nov 30 stays empty (November cap 20 of 20, worst case). New Short 027 Pepsi chip company scheduled Dec 9 17:00 (uuid -3445811172061919049, YouTube only, auto-publish, cover 1500 ms, media at commit 2867747). DECEMBER count: 9 of 20 scheduled (Dec 1-9).
 - Nov 30 run (14:45 ET, Monday): nothing has posted since 018 (Nov 23); Metricool shows the Dec 1-9 backlog (019-v2 to 027) pending. Dec 1-3 are all filled, so per the 3-day window no new Short this run; the next one gets made when an empty day enters the window (Dec 10, on the Dec 7 run), so 019-024 data can shape it. DECEMBER count: 9 of 20 scheduled (Dec 1-9).
+- Dec 1 run (Tuesday): Metricool still shows all 9 December posts pending (019-v2 Dec 1 17:00 through 027 Dec 9 17:00, YouTube only). Dec 1-4 filled, so no new Short this run. DECEMBER count: 9 of 20 scheduled, 0 published yet. No calendar events (Hudson, Nov 29).
 
 ## Production notes
 - 2026-11-07: bigword text wider than ~5 characters spills off the frame during the punch-in; keep bigwords to 4-5 characters. Node labels over ~13 characters get cut at the side edges. Emoji with square silhouettes (📅 ↩️) render as blank squares in node icons; use shaped ones (⏳ 🔓 💰 🔍).
@@ -230,3 +231,6 @@ Takeaways now in the runbook:
   - Scheduled videos 019-v2 to 027 already meet rules 7-11; nothing to re-render.
   - No new Short today (Dec 1-3 filled), so no review_fix applied. Rule 11 (plain one-claim headline) is untested until 019-v2 posts Dec 1: judge it on 019-021 stayed-to-watch vs the 37.5% median.
   - Post-time test (10 videos, Studio Nov 23): 17:00 (009, 011, 013, 015, 017) avg 486 views / 36.2% stayed, median 362 views; 12:30 (010, 012, 014, 016, 018) avg 286 views / 42.7% stayed, median 146 views. Split result: 17:00 gets more views (009 carries it), 12:30 holds slightly better. No winner; keep alternating.
+- 2026-12-01 review (Studio snapshot Nov 23 15:10, 8 days old; Metricool YTEV channel rows unchanged: 156 / 70 / 53 views Nov 23-25, Nov 26+ empty; subscribers 5).
+  - No Short newly past 24 h without a note, and nothing has published since Nov 23, so no new cause, no new rule, no re-render. 019-v2 posts today 17:00: first test of rule 11 (plain one-claim headline).
+  - Hudson not re-pinged about stale Studio numbers (covered in the Nov 30 Monday report). Ping on the Dec 3 run if 019-v2 (and 020) still have no Studio row by then.

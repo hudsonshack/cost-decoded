@@ -238,4 +238,5 @@ Takeaways now in the runbook:
 - 2026-12-02 review (Studio snapshot Nov 23 15:10, 9 days old; Metricool YTVV per-video rows empty, YTEV channel rows unchanged through Nov 25; vidIQ 0 credits until Dec 6).
   - 019-v2 Visa (22 h) and 020 Google/Apple (2 h): under 24 h, no review yet. Video IDs added, notes set to 'Studio check to fill in'.
   - No new cause, no new rule, no re-render; scheduled 021-027 already meet rules 7-11. No new Short today (Dec 2-4 filled).
-  - Dec 3 run: review 019-v2 against the 37.5% stayed median; ping Hudson if the sheet still has no Studio numbers for 019-v2/020.
+  - Dec 3 run: review 019-v2 against the 37.5% stayed median once numbers exist.
+- 2026-12-03 Hudson: "Stop sending me updates, just continue to post everyday." No more reports or pings (scheduled task prompt + RUNBOOK Step 7 updated). Only a single push if posting stops and a run can't fix it. December's 20 Metricool posts run out on Dec 20 at one a day, so Dec 21-31 will be empty unless he upgrades Metricool or the Mac route runs; runs keep the queue going from Jan 1.

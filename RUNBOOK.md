@@ -140,5 +140,5 @@ After scheduling, by any route:
 ## Analytics
 Pull last week's numbers from Metricool analytics, and from YouTube Studio's Analytics tab in Chrome for anything Metricool doesn't show (swipe-away rate, retention curve).
 
-## Step 7: Report
-Once the formula is locked, only contact Hudson about analytics and recommended changes: what was scheduled, how last week performed, and what you think should change (and why). Ask him before any major change to the formula. Also flag anything that needs him (a connection that broke, a policy notice).
+## Step 7: Report (Hudson, Dec 3 2026: "Stop sending me updates, just continue to post everyday.")
+Don't message Hudson. No Monday reports, summaries, stale-Studio reminders or cap notices: write the weekly analysis into LEARNINGS.md "Video reviews" and use it to steer the next videos. Keep a Short going out every day. The only exception is one short push notification when Shorts have stopped going out and the run can't fix it (Metricool or YouTube disconnected, a policy notice, every render failing), sent once per problem and logged in LEARNINGS.md. Don't make major formula changes beyond what this runbook already allows.

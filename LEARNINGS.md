@@ -33,6 +33,7 @@ Append weekly findings from analytics here.
 - Dec 1 run (Tuesday): Metricool still shows all 9 December posts pending (019-v2 Dec 1 17:00 through 027 Dec 9 17:00, YouTube only). Dec 1-4 filled, so no new Short this run. DECEMBER count: 9 of 20 scheduled, 0 published yet. No calendar events (Hudson, Nov 29).
 - Dec 2 run (14:45 ET, Wednesday): 019-v2 published Dec 1 17:00 (YouTube BOkV1PhaI7o) and 020 published Dec 2 12:30 (p3ePyZGgqsA); video IDs added to the sheet. Dec 2-4 filled (020, 021, 022), so no new Short this run. DECEMBER count: 9 of 20 scheduled (2 published, 7 pending through Dec 9). No calendar events.
 - Dec 3 run (14:45 ET, Thursday): Metricool shows 019-v2 and 020 published, 021 pending for today 17:00, 022-027 pending Dec 4-9 (YouTube only). Dec 4-6 filled, so no new Short this run. DECEMBER count: 9 of 20 scheduled (2 published, 7 pending through Dec 9). No calendar events, no message to Hudson.
+- Dec 4 run (14:45 ET, Friday): 021 published Dec 3 17:00 (YouTube SB_6bT-tWjo) and 022 published Dec 4 12:30 (sYsJmdqTCnI); IDs added to the sheet. 023-027 pending Dec 5-9. Dec 5-7 filled, so no new Short this run (next one when Dec 10 enters the window on the Dec 7 run). DECEMBER count: 9 of 20 scheduled (4 published, 5 pending through Dec 9). No media past 30 days yet (001 hits 30 days Dec 7). No calendar events, no message to Hudson.
 
 ## Production notes
 - 2026-11-07: bigword text wider than ~5 characters spills off the frame during the punch-in; keep bigwords to 4-5 characters. Node labels over ~13 characters get cut at the side edges. Emoji with square silhouettes (📅 ↩️) render as blank squares in node icons; use shaped ones (⏳ 🔓 💰 🔍).
@@ -244,4 +245,8 @@ Takeaways now in the runbook:
   - 019-v2 Visa (46 h) and 020 Google/Apple (26 h): past 24 h but no numbers anywhere, so no cause written; kept 'Studio check to fill in'. Rule 11 is still untested.
   - No new cause, no new rule, no re-render; scheduled 021-027 already meet rules 7-11. No new Short today (Dec 4-6 filled).
   - Next run with credits (Dec 6+): spend 5 vidIQ credits on 019-v2, 020, 021, 022 views/likes if Studio is still stale, so rule 11 can be judged.
+- 2026-12-04 review (Studio snapshot Nov 23 15:10, 11 days old; Metricool YTVV per-video rows empty, YTEV channel rows unchanged (nothing for Dec 1-3); vidIQ 0 credits until Dec 6).
+  - 019-v2 Visa (70 h), 020 Google/Apple (50 h), 021 Amazon (22 h), 022 Disney (2 h): no numbers anywhere, so no cause written; kept 'Studio check to fill in'. Rule 11 still untested.
+  - No new cause, no new rule, no re-render; scheduled 023-027 already meet rules 7-11. No new Short today (Dec 5-7 filled).
+  - Dec 6+ run: spend vidIQ credits on 019-v2 to 022 views/likes if Studio is still stale.
 - 2026-12-03 Hudson: "Stop sending me updates, just continue to post everyday." No more reports or pings (scheduled task prompt + RUNBOOK Step 7 updated). Only a single push if posting stops and a run can't fix it. December's 20 Metricool posts run out on Dec 20 at one a day, so Dec 21-31 will be empty unless he upgrades Metricool or the Mac route runs; runs keep the queue going from Jan 1.

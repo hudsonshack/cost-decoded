@@ -10,7 +10,7 @@
  "ab": "B",
  "cover_ms": 1500,
  "post_slot": "17:00",
- "review_fix": "Nov 29 review: no new Studio data since Nov 23 and nothing has published since (Metricool cap), so no new cause; the open rules apply, led by rule 11 (017 + 018: two-number headlines lost 65-68% in the swipe) and 009's best-viewed 'X isn't really a Y' reversal. 027 opens on a plain no-number reversal headline PEPSI IS A / CHIP COMPANY over the exact US Pepsi 12-pack on black (rules 7 + 11), line 1 is the 6-word claim with no setup (rule 2), brand money-engine reversal (rule 10), the only comparison sits in a chart that reveals on its line's first word, about 33 s (rule 9). Story format (025 Story, 026 Paradox), no proof card (026 had one), a visual order unlike 026 (ticker, archival, statement, compare_bars; no nodes or donut).",
+ "review_fix": "Dec 9 re-render (v2): the Dec 9 review found that plain no-number, no-'you' reversal headlines trail (019 VISA ISN'T A BANK 115 views, 022 PARKS BEAT THE MOVIES 488, 021 AMAZON ISN'T A STORE 677, 026 COKE DOESN'T BOTTLE COKE 7 at 26 h) while one-dollar-number or 'you' headlines lead (020 $20B 1,621, 023 $6.4 BILLION 1,194, 025 YOU SKIP 1,178 in 2 days). 027's PEPSI IS A / CHIP COMPANY had the same problem, so the hook became the 'you' claim YOUR CHIPS / OUTEARN SODA with line 1 'Your bag of chips makes Pepsi more money than soda.' (rule 12). Rest unchanged. | Original: Nov 29 review: no new Studio data since Nov 23 and nothing has published since (Metricool cap), so no new cause; the open rules apply, led by rule 11 (017 + 018: two-number headlines lost 65-68% in the swipe) and 009's best-viewed 'X isn't really a Y' reversal. 027 opens on a plain no-number reversal headline PEPSI IS A / CHIP COMPANY over the exact US Pepsi 12-pack on black (rules 7 + 11), line 1 is the 6-word claim with no setup (rule 2), brand money-engine reversal (rule 10), the only comparison sits in a chart that reveals on its line's first word, about 33 s (rule 9). Story format (025 Story, 026 Paradox), no proof card (026 had one), a visual order unlike 026 (ticker, archival, statement, compare_bars; no nodes or donut).",
  "title": "Does Pepsi Make More Money From Chips Than Soda?",
  "description": "PepsiCo got 58% of its 2025 sales from foods like Lay's, Doritos and Cheetos, and in 2024 its North American snacks earned nearly three times the operating profit of its North American drinks.\n#pepsi #doritos #business #shorts\n\nSources: PepsiCo 2025 Form 10-K (Feb 3, 2026); PepsiCo fourth quarter and full year 2025 results (Feb 3, 2026); The Strategy Story, PepsiCo business model 2026; PepsiCo CAGNY 2026 presentation summary (Quartr, Feb 18, 2026); PepsiCo newsroom, How Lay's grew from a small business into a global brand (Jul 3, 2026); Wikipedia (Frito-Lay; Donald M. Kendall)\nPhotos: JeepersMedia (Mike Mozart), Fraser Mummery (CC BY 2.0, Flickr)",
  "tags": [
@@ -31,7 +31,7 @@
  "first_comment": "Be honest: if you could only keep one, Doritos or Pepsi? 🥤",
  "scenes": [
   {
-   "say": "Pepsi is really a chip company.",
+   "say": "Your bag of chips makes Pepsi more money than soda.",
    "visual": {
     "type": "photo_hook",
     "file": "assets/photos/pep-hook.jpg",
@@ -41,11 +41,11 @@
     ],
     "pan": 0.0,
     "lines": [
-     "PEPSI IS A",
-     "CHIP COMPANY"
+     "YOUR CHIPS",
+     "OUTEARN SODA"
     ],
     "highlight": [
-     "CHIP"
+     "CHIPS"
     ],
     "scale": 0.105,
     "y": 0.13

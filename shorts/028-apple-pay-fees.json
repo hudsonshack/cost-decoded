@@ -1,0 +1,185 @@
+{
+ "format": "short",
+ "speed": 1.1,
+ "music": {
+  "file": "assets/music/empty-street-static.mp3",
+  "db": -22,
+  "duck_db": 4
+ },
+ "playbook": "trick",
+ "ab": "B",
+ "cover_ms": 1500,
+ "post_slot": "12:30",
+ "review_fix": "Dec 9 review (vidIQ views, Studio stale since Nov 23): no-number, no-'you' reversal headlines trailed (019 VISA ISN'T / A BANK 115 views, 022 PARKS BEAT / THE MOVIES 488, 021 AMAZON ISN'T / A STORE 677, 026 COKE DOESN'T / BOTTLE COKE 7 at 26 h) while a 'you' stake or one dollar number led (025 YOU SKIP, / THEY PROFIT 1,178 in 2 days, 020 $20B 1,621, 023 $6.4 BILLION 1,194). New rule 12. So 028 opens on the 'you' claim YOUR TAP / PAYS APPLE over the exact Apple Pay logo (a US parking meter), line 1 is that claim in 10 words, money-engine angle on Apple (rule 10) with a current hook (class action certified Sept 2026, appeal denied Dec 1 2026), 33 s, Trick format (026 Paradox, 027 Story), proof card (027 had none).",
+ "title": "Does Apple Get Paid Every Time You Use Apple Pay?",
+ "description": "Banks pay Apple about 15 cents of every $100 you spend with Apple Pay on a credit card, and a lawsuit that just won class-action status says it adds up to $1 billion a year.\n#applepay #apple #money #shorts\n\nSources: MacRumors (Sep 12, 2014, citing the Financial Times; Oct 5, 2021, citing The Wall Street Journal; Sep 25, 2026; Dec 4, 2026); AppleInsider (Sep 12, 2014); 9to5Mac (Sep 25, 2026; Dec 1, 2026), quoting the Hagens Berman release on the credit unions' lawsuit\nPhotos: willbuckner, ShashiBellamkonda (CC BY 2.0, Flickr); gruntzooki, Tim Evanson (CC BY-SA 2.0, Flickr)",
+ "tags": [
+  "apple pay",
+  "apple pay fees",
+  "does apple make money from apple pay",
+  "apple pay lawsuit",
+  "apple pay class action",
+  "apple pay banks",
+  "business explained"
+ ],
+ "highlight_words": [
+  "apple",
+  "pays",
+  "cut"
+ ],
+ "first_comment": "Be honest: do you pay with your phone, or still swipe the card? 📱",
+ "scenes": [
+  {
+   "say": "Every time you tap Apple Pay, your bank pays Apple.",
+   "visual": {
+    "type": "photo_hook",
+    "file": "assets/photos/ap-hook.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "pan": 0.0,
+    "lines": [
+     "YOUR TAP",
+     "PAYS APPLE"
+    ],
+    "highlight": [
+     "PAYS"
+    ],
+    "scale": 0.115,
+    "y": 0.13
+   },
+   "source": "Card issuers pay Apple a fee on Apple Pay purchases: MacRumors Sep 25 2026 ('a 0.15 percent fee for credit cards and half a cent for debit cards, according to the lawsuit'); MacRumors Dec 4 2026; 9to5Mac Dec 1 2026; FT via MacRumors Sep 12 2014; WSJ via MacRumors Oct 5 2021"
+  },
+  {
+   "say": "Coffee, gas, groceries. Apple gets a cut.",
+   "visual": {
+    "type": "broll",
+    "file": "assets/photos/ap-meter.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ]
+   },
+   "cues": [
+    {
+     "at": "cut",
+     "type": "emoji",
+     "text": "💸",
+     "x": 0.5,
+     "y": 0.64,
+     "w": 0.26,
+     "rot": -6
+    }
+   ],
+   "source": "The fee applies to every Apple Pay purchase made with an issuer's card (MacRumors Sep 12 2014: '0.15 percent of each purchase'; 9to5Mac Dec 1 2026)"
+  },
+  {
+   "say": "On credit cards, banks pay Apple {15¢|fifteen cents} of every {$100|hundred dollars} you spend.",
+   "visual": {
+    "type": "big_number",
+    "value": 15,
+    "prefix": "",
+    "suffix": "¢",
+    "decimals": 0,
+    "color": "good",
+    "caption": "per $100, credit cards"
+   },
+   "source": "0.15% of each credit purchase = 15 cents per $100: MacRumors Sep 12 2014 (FT); AppleInsider Sep 12 2014; MacRumors Sep 25 2026 ($1,000 purchase -> $1.50); 9to5Mac Sep 25 + Dec 1 2026"
+  },
+  {
+   "say": "On debit, half a cent per tap.",
+   "visual": {
+    "type": "broll",
+    "file": "assets/photos/ap-ad.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "cues": [
+    {
+     "at": "tap",
+     "type": "emoji",
+     "text": "👆",
+     "x": 0.5,
+     "y": 0.66,
+     "w": 0.26,
+     "rot": -6
+    }
+   ],
+   "source": "Debit: half a cent / $0.005 per transaction: MacRumors Sep 25 + Dec 4 2026; 9to5Mac Sep 25 + Dec 1 2026 (per the lawsuit)"
+  },
+  {
+   "say": "But here's the interesting part: why would banks agree to that?",
+   "visual": {
+    "type": "statement",
+    "lines": [
+     "WHY WOULD",
+     "BANKS PAY?"
+    ],
+    "highlight": [
+     "pay?"
+    ],
+    "scale": 0.11
+   },
+   "source": "Turn; no figure"
+  },
+  {
+   "say": "Banks say Apple made sure only Apple Pay could tap to pay on iPhones.",
+   "visual": {
+    "type": "proof",
+    "kicker": "Plaintiffs' lawyers, Sept 2026",
+    "quote": "On iOS devices, Apple has ensured that only its mobile wallet, Apple Pay, can make contactless payments at the point of sale.",
+    "highlight": "only its mobile wallet, Apple Pay",
+    "hl_at": 2.0
+   },
+   "source": "Hagens Berman release quoted verbatim in 9to5Mac Sep 25 2026; MacRumors Dec 4 2026 ('claims Apple blocked rival tap-to-pay wallets on the iPhone'). Allegation, attributed to the banks."
+  },
+  {
+   "say": "Their lawsuit says Apple collects up to {$1 billion|a billion dollars} a year this way.",
+   "visual": {
+    "type": "big_number",
+    "value": 1,
+    "prefix": "$",
+    "suffix": "B",
+    "decimals": 0,
+    "color": "good",
+    "caption": "a year in fees, the suit claims"
+   },
+   "source": "MacRumors Sep 25 2026 ('the suit claims Apple illegally collects up to $1 billion annually in fees'); 9to5Mac Sep 25 2026 quoting the release ('extracting up to $1 billion annually in fees'). Allegation."
+  },
+  {
+   "say": "This month, an appeals court let the banks keep suing together.",
+   "visual": {
+    "type": "broll",
+    "file": "assets/photos/ap-justice.jpg",
+    "focus": [
+     0.45,
+     0.5
+    ]
+   },
+   "source": "Class certified Sept 2026 by Judge Jeffrey White (MacRumors Sep 25 2026; 9to5Mac Sep 25 2026); Ninth Circuit denied Apple's bid to appeal 2-1 on Dec 1 2026 (9to5Mac Dec 1 2026; MacRumors Dec 4 2026). Banks and credit unions 'can continue suing Apple as a group' (MacRumors)."
+  },
+  {
+   "say": "So Apple never has to charge you a cent, because",
+   "visual": {
+    "type": "broll",
+    "file": "assets/photos/ap-sign.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cues": [
+    {
+     "at": "charge",
+     "type": "follow",
+     "x": 0.5,
+     "y": 0.6
+    }
+   ],
+   "source": "Loop line into the hook; no article says shoppers pay Apple a fee (fee is paid by card issuers)"
+  }
+ ]
+}

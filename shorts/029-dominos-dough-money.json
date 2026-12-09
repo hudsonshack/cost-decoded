@@ -1,0 +1,231 @@
+{
+ "format": "short",
+ "speed": 1.05,
+ "music": {
+  "file": "assets/music/empty-street-static.mp3",
+  "db": -22,
+  "duck_db": 4
+ },
+ "playbook": "paradox",
+ "ab": "B",
+ "cover_ms": 1500,
+ "post_slot": "17:00",
+ "review_fix": "Dec 9 review, rule 12: the headline carries one dollar number with a surprising source (the 020 $20B / 023 $6.4 BILLION pattern that led 019-026) instead of a plain no-number reversal like 021/022/026. 029 opens on $3 BILLION / IN DOUGH over the exact Domino's logo, line 1 is the 10-word claim, brand money-engine reversal (supply chain = 60.5% of 2025 revenue; 99% of stores franchised), the comparison sits in a chart that reveals on its line's first word, about 35 s, Paradox (028 Trick), no proof card (028 had one), visual order unlike 026 (ticker, nodes, compare_bars, donut, statement).",
+ "title": "How Does Domino's Actually Make Money?",
+ "description": "Domino's sold $2.99 billion of dough, food and supplies to pizza stores last year, about 60% of its revenue, while franchisees own 99% of its stores.\n#dominos #pizza #business #shorts\n\nSources: Domino's Pizza Form 10-K for fiscal 2025 (Feb 2026); Domino's fourth quarter and fiscal 2025 results (Feb 23, 2026) via ir.dominos.com, Finviz and Franchising.com; Zacks (Feb 2026); Domino's third quarter 2026 results via PR Newswire (Oct 13, 2026)\nPhotos: JeepersMedia (Mike Mozart), Rusty Clark, The Pizza Review, Crystl, whitneyinchicago (CC BY 2.0, Flickr)",
+ "tags": [
+  "how does dominos make money",
+  "dominos business model",
+  "dominos supply chain",
+  "dominos franchise",
+  "dominos pizza",
+  "pizza franchise",
+  "business explained"
+ ],
+ "highlight_words": [
+  "dough",
+  "stores",
+  "twist"
+ ],
+ "first_comment": "Be honest: Domino's, Pizza Hut, or the local pizza place? 🍕",
+ "scenes": [
+  {
+   "say": "Domino's brings in {$3 billion|three billion dollars} selling to its own stores.",
+   "visual": {
+    "type": "photo_hook",
+    "file": "assets/photos/dom-hook.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "pan": 0.0,
+    "lines": [
+     "$3 BILLION",
+     "IN DOUGH"
+    ],
+    "highlight": [
+     "$3",
+     "BILLION"
+    ],
+    "scale": 0.115,
+    "y": 0.13
+   },
+   "source": "Domino's FY2025 10-K: 'our supply chain segment accounted for $2.99 billion, or 60.5%, of our consolidated revenues'; Q4/FY2025 release revenue table: supply chain $2,989,529K (ir.dominos.com/node/24181; Finviz; Franchising.com)"
+  },
+  {
+   "say": "But {99%|ninety nine percent} of Domino's stores are owned by franchisees.",
+   "visual": {
+    "type": "broll",
+    "file": "assets/photos/dom-lot.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cues": [
+    {
+     "at": "percent",
+     "type": "emoji",
+     "text": "🏠",
+     "x": 0.5,
+     "y": 0.64,
+     "w": 0.28,
+     "rot": -6
+    }
+   ],
+   "source": "FY2025 release About section: franchise owners 'accounted for 99% of Domino's stores as of the end of the fourth quarter of 2025'; store table: U.S. 6,924 franchise vs 262 company-owned (Finviz; Franchising.com)"
+  },
+  {
+   "say": "So how does Domino's actually make money?",
+   "visual": {
+    "type": "statement",
+    "lines": [
+     "HOW DOES IT",
+     "MAKE MONEY?"
+    ],
+    "highlight": [
+     "money?"
+    ],
+    "scale": 0.105
+   },
+   "source": "Paradox question; no figure"
+  },
+  {
+   "say": "It runs {22|twenty two} dough factories across the U.S.",
+   "visual": {
+    "type": "ticker",
+    "from": 0,
+    "to": 22,
+    "count_at": 0.05,
+    "count_dur": 1.2,
+    "color": "good",
+    "label_top": "Domino's, U.S.",
+    "lines": [
+     "dough factories"
+    ],
+    "highlight": [
+     "dough"
+    ]
+   },
+   "source": "FY2025 10-K Item 1: 'In the U.S., we operate 22 regional dough manufacturing and supply chain centers'"
+  },
+  {
+   "say": "Trucks carry fresh dough, food, even pizza boxes to nearly every store.",
+   "visual": {
+    "type": "broll",
+    "file": "assets/photos/dom-truck.jpg",
+    "focus": [
+     0.45,
+     0.5
+    ]
+   },
+   "cues": [
+    {
+     "at": "dough",
+     "type": "emoji",
+     "text": "🚚",
+     "x": 0.5,
+     "y": 0.66,
+     "w": 0.26,
+     "rot": -6
+    }
+   ],
+   "source": "10-K: centers 'produce fresh dough and purchase, receive, store and deliver quality food and other complementary items' to 'substantially all of our U.S. stores'; release: food basket 'including both food and cardboard products' bought from U.S. supply chain centers"
+  },
+  {
+   "say": "Supplies: {$3 billion|three billion} last year. Royalties: about {$1 billion|one billion}.",
+   "visual": {
+    "type": "compare_bars",
+    "title": "Domino's revenue, 2025",
+    "reveal_at": [
+     "Supplies",
+     "Royalties"
+    ],
+    "prefix": "$",
+    "suffix": "B",
+    "decimals": 1,
+    "items": [
+     {
+      "label": "Supplies",
+      "value": 3.0,
+      "color": "good"
+     },
+     {
+      "label": "Royalties",
+      "value": 1.0,
+      "color": "text"
+     }
+    ]
+   },
+   "source": "FY2025 revenue table: supply chain $2,989.5M; U.S. franchise royalties and fees $677.1M + international franchise royalties and fees $338.7M = $1,015.8M (10-K; release via Finviz/Franchising.com)"
+  },
+  {
+   "say": "That's {60%|sixty percent} of everything Domino's brings in.",
+   "visual": {
+    "type": "donut",
+    "value": 60,
+    "color": "good",
+    "caption": "of revenue = selling supplies"
+   },
+   "source": "10-K: supply chain = 60.5% of consolidated revenues (fiscal 2025); $2,989.5M / $4,940.0M"
+  },
+  {
+   "say": "The twist? Franchisees don't have to buy from Domino's.",
+   "visual": {
+    "type": "statement",
+    "lines": [
+     "NOT",
+     "REQUIRED"
+    ],
+    "highlight": [
+     "required"
+    ],
+    "scale": 0.11
+   },
+   "source": "10-K Item 1A: 'U.S. franchisees are not required to purchase food and other products from us'"
+  },
+  {
+   "say": "Nearly all of them do anyway, and the ones who buy all their food get a share of the profit.",
+   "visual": {
+    "type": "broll",
+    "file": "assets/photos/dom-dough.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cues": [
+    {
+     "at": "share",
+     "type": "emoji",
+     "text": "💰",
+     "x": 0.5,
+     "y": 0.66,
+     "w": 0.26,
+     "rot": -6
+    }
+   ],
+   "source": "10-K Item 1A: 'substantially all U.S. franchisees purchased food and other products from us and our suppliers in 2025'; Item 1: 'profit-sharing arrangements to U.S. and Canadian franchisees who purchase all of their food for their stores from our centers'"
+  },
+  {
+   "say": "Dough, food and cardboard. That's how",
+   "visual": {
+    "type": "broll",
+    "file": "assets/photos/dom-pizza.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cues": [
+    {
+     "at": "cardboard",
+     "type": "follow",
+     "x": 0.5,
+     "y": 0.6
+    }
+   ],
+   "source": "Loop line into the hook"
+  }
+ ]
+}

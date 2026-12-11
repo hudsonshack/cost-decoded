@@ -1,0 +1,190 @@
+{
+ "format": "short",
+ "speed": 1.05,
+ "music": {
+  "file": "assets/music/empty-street-static.mp3",
+  "db": -22,
+  "duck_db": 4
+ },
+ "playbook": "paradox",
+ "ab": "B",
+ "cover_ms": 1500,
+ "post_slot": "17:00",
+ "review_fix": "Dec 11 review: one dollar number + surprising source (020 $20B 1,621; 023 $6.4 BILLION 1,194) and 'you'-money headlines (028, 025) lead; no-number reversals trail (026 at 11 views). So 031 opens on one dollar number in a surprising place ($5 ITEMS AT / DOLLAR TREE) over the full Dollar Tree sign, line 1 is that claim in 10 words, current news (Q3 results Nov 24 2026: about 7,400 multi-price stores, traffic +3.8%), Paradox format (030 Trick), no proof card (030 had one), visual order unlike 029 (archival $1.00 sign, ticker, donut, compare-free).",
+ "title": "Why Is Dollar Tree Not a Dollar Anymore?",
+ "description": "Dollar Tree moved its $1 price to $1.25 in 2021 and now sells $3 to $5 items in about 7,400 stores, and its latest quarter brought in more shoppers, not fewer.\n#dollartree #shopping #money #shorts\n\nSources: Dollar Tree Q3 2026 results (Business Wire via Finviz, Nov 24, 2026); The Shelby Report (Nov 25, 2026); Chain Store Age (Nov 24, 2026); Motley Fool (Nov 24, 2026); NPR (Nov 23, 2021); Inc. (Jun 1, 2026); Retail TouchPoints (Mar 17, 2026); Stocktwits (Mar 5, 2026)\nPhotos: JeepersMedia / Mike Mozart (CC BY 2.0, Flickr)",
+ "tags": [
+  "dollar tree",
+  "dollar tree prices",
+  "dollar tree $1.25",
+  "dollar tree multi price",
+  "why is dollar tree not a dollar",
+  "discount stores",
+  "business explained"
+ ],
+ "highlight_words": [
+  "dollar",
+  "five",
+  "more"
+ ],
+ "first_comment": "Be honest: still worth it at $1.25, or not a deal anymore? 🛒",
+ "scenes": [
+  {
+   "say": "Dollar Tree now sells {$5|five dollar} items in most of its stores.",
+   "visual": {
+    "type": "photo_hook",
+    "file": "assets/photos/dt-hook.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "pan": 0.0,
+    "lines": [
+     "$5 ITEMS AT",
+     "DOLLAR TREE"
+    ],
+    "highlight": [
+     "$5"
+    ],
+    "scale": 0.112,
+    "y": 0.13
+   },
+   "source": "Multi-price items $3 to $5 (Chain Store Age Nov 24 2026; Retail TouchPoints Mar 17 2026 '$3 to $5 range'; Stocktwits Mar 5 2026 '$3 to $7'); about 7,400 multi-price stores of 9,511 (Business Wire Q3 release Nov 24 2026; Shelby Report Nov 25 2026); 'nearly 80% of its stores' (Motley Fool Nov 24 2026)"
+  },
+  {
+   "say": "For thirty five years, the sign said everything's a dollar.",
+   "visual": {
+    "type": "broll",
+    "file": "assets/photos/dt-1dollar-pad.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "archival": true
+   },
+   "cues": [
+    {
+     "at": "sign",
+     "type": "bigword",
+     "text": "$1",
+     "color": "good"
+    }
+   ],
+   "source": "'For 35 years, the discount chain Dollar Tree committed to selling almost everything for $1' (NPR Nov 23 2021); photo shows 'Where Everything's $1.00' sign"
+  },
+  {
+   "say": "In 2021, that dollar became {$1.25|a dollar twenty five}.",
+   "visual": {
+    "type": "big_number",
+    "value": 1.25,
+    "prefix": "$",
+    "suffix": "",
+    "decimals": 2,
+    "color": "bad",
+    "caption": "the new dollar, since 2021"
+   },
+   "source": "'Prices for most items will increase to $1.25' (NPR Nov 23 2021); 'In 2021, the discount chain abandoned its signature $1 limit' (Inc. Jun 1 2026); Retail TouchPoints Mar 2026 '$1.25 leadership'"
+  },
+  {
+   "say": "Now it's three, four, five dollars. Even higher.",
+   "visual": {
+    "type": "broll",
+    "file": "assets/photos/dt-store.jpg",
+    "focus": [
+     0.35,
+     0.5
+    ]
+   },
+   "cues": [
+    {
+     "at": "five",
+     "type": "bigword",
+     "text": "$5",
+     "color": "bad"
+    }
+   ],
+   "source": "$3 to $5 (Chain Store Age; Retail TouchPoints); $3 to $7, sometimes $10 (Stocktwits Mar 5 2026)"
+  },
+  {
+   "say": "So it's not a dollar store. And here's the paradox: prices went up, and shoppers came back for more.",
+   "visual": {
+    "type": "statement",
+    "lines": [
+     "PRICES UP.",
+     "SHOPPERS UP."
+    ],
+    "highlight": [
+     "shoppers"
+    ],
+    "scale": 0.1
+   },
+   "source": "Q3 2026 traffic +3.8% (Business Wire release Nov 24 2026; Shelby Report; Motley Fool)"
+  },
+  {
+   "say": "About {7,400|seventy four hundred} stores now sell the pricier stuff.",
+   "visual": {
+    "type": "ticker",
+    "from": 0,
+    "to": 7400,
+    "plain": false,
+    "prefix": "",
+    "suffix": "",
+    "count_at": 0.2,
+    "count_dur": 1.4,
+    "color": "good",
+    "label_top": "multi-price stores",
+    "lines": [
+     "nearly 8 in 10 stores"
+    ],
+    "highlight": [
+     "8"
+    ]
+   },
+   "source": "'ending the quarter with approximately 7,400 multi-price stores' (Business Wire Q3 release via Finviz Nov 24 2026); Shelby Report Nov 25 2026; Chain Store Age Nov 24 2026; 'nearly 80% of its stores' (Motley Fool)"
+  },
+  {
+   "say": "Last quarter, visits rose almost four percent, and sales hit {$5.1 billion|five point one billion}.",
+   "visual": {
+    "type": "big_number",
+    "value": 5.1,
+    "prefix": "$",
+    "suffix": "B",
+    "decimals": 1,
+    "color": "good",
+    "caption": "sales, Aug-Oct 2026"
+   },
+   "cues": [
+    {
+     "at": "visits",
+     "type": "emoji",
+     "text": "🛒",
+     "x": 0.5,
+     "y": 0.72,
+     "w": 0.22,
+     "rot": -6
+    }
+   ],
+   "source": "'Net sales increased 6.9% to $5.1 billion'; traffic +3.8% (Business Wire Q3 release Nov 24 2026; Shelby Report Nov 25 2026; Chain Store Age Nov 24 2026); quarter ended Oct 31 2026"
+  },
+  {
+   "say": "A dollar twenty five, then three, then five. That's the new dollar, and",
+   "visual": {
+    "type": "broll",
+    "file": "assets/photos/dt-pylon.jpg",
+    "focus": [
+     0.45,
+     0.5
+    ]
+   },
+   "cues": [
+    {
+     "at": "new",
+     "type": "follow",
+     "x": 0.5,
+     "y": 0.6
+    }
+   ],
+   "source": "Loop summary into the hook"
+  }
+ ]
+}

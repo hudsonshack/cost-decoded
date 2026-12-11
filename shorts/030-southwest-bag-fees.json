@@ -1,0 +1,206 @@
+{
+ "format": "short",
+ "speed": 1.1,
+ "music": {
+  "file": "assets/music/empty-street-static.mp3",
+  "db": -22,
+  "duck_db": 4
+ },
+ "playbook": "trick",
+ "ab": "B",
+ "cover_ms": 1500,
+ "post_slot": "12:30",
+ "review_fix": "Dec 11 review (vidIQ views, Studio stale since Nov 23): 'you' headlines about the viewer's own money lead (028 YOUR TAP / PAYS APPLE 1,186 views in 26 h, the channel's fastest start; 025 YOU SKIP, / THEY PROFIT 1,184), while 027's softer 'you' (YOUR CHIPS / OUTEARN SODA, not the viewer's money) did 634 in 2 days and no-number 026 COKE DOESN'T / BOTTLE COKE stalled at 11. So 030 opens on the viewer's own bill with one dollar number (YOUR BAG IS / NOW $45) over the exact Southwest 737, line 1 is that claim in 10 words, current change (April 2026 hike), money-engine twist (the fee steers you to the credit card), Trick format (029 Paradox), proof card (029 had none), about 34 s.",
+ "title": "Why Did Southwest Start Charging for Bags?",
+ "description": "Southwest's own 2024 math said bag fees would bring in $1.5 billion a year but cost $1.8 billion in lost customers, and it charged anyway: the first checked bag is now $45, unless you carry its credit card.\n#southwest #airlines #money #shorts\n\nSources: Fortune/AP (May 27, 2025; Apr 8, 2026); AirlineGeeks (Apr 8, 2026); TravelPulse (Apr 8, 2026); CBS News Texas (Sept 2024, updated Mar 11, 2025); Reuters via StreetInsider (Mar 2025); Business Insider via AOL (May 30, 2025)\nPhotos: TDelCoro, wbaiv, Dhaval Jani (CC BY-SA 2.0, Flickr); kevin dooley (CC BY 2.0, Flickr)",
+ "tags": [
+  "southwest airlines",
+  "southwest bag fees",
+  "southwest checked bag fee",
+  "bags fly free",
+  "airline bag fees",
+  "southwest credit card",
+  "business explained"
+ ],
+ "highlight_words": [
+  "free",
+  "card",
+  "$45"
+ ],
+ "first_comment": "Be honest: do you check a bag, or cram it all into a carry-on? 🧳",
+ "scenes": [
+  {
+   "say": "Your first checked bag on Southwest now costs {$45|forty five dollars}.",
+   "visual": {
+    "type": "photo_hook",
+    "file": "assets/photos/sw-hook.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "pan": 0.0,
+    "lines": [
+     "YOUR BAG IS",
+     "NOW $45"
+    ],
+    "highlight": [
+     "$45"
+    ],
+    "scale": 0.115,
+    "y": 0.13
+   },
+   "source": "First checked bag $45 for tickets bought from Apr 9 2026 (Fortune/AP Apr 8 2026; AirlineGeeks Apr 8 2026; TravelPulse Apr 8 2026)"
+  },
+  {
+   "say": "For decades, Southwest bags flew free.",
+   "visual": {
+    "type": "broll",
+    "file": "assets/photos/sw-lasvegas.jpg",
+    "focus": [
+     0.55,
+     0.5
+    ]
+   },
+   "cues": [
+    {
+     "at": "bags",
+     "type": "bigword",
+     "text": "$0",
+     "color": "good"
+    }
+   ],
+   "source": "'For decades, Southwest allowed all of its customers to travel with up to two checked bags, free of charge' (Men's Journal via Yahoo Dec 24 2025); 'decades-long' perk, years of ad campaigns (Fortune/AP May 27 2025)"
+  },
+  {
+   "say": "Then in May 2025 they started charging. Now it's ten more.",
+   "visual": {
+    "type": "ticker",
+    "from": 0,
+    "to": 45,
+    "prefix": "$",
+    "suffix": "",
+    "count_at": 0.3,
+    "count_dur": 1.6,
+    "color": "bad",
+    "label_top": "first checked bag",
+    "lines": [
+     "$35 from May 2025",
+     "$45 since April"
+    ],
+    "highlight": [
+     "$45"
+    ]
+   },
+   "source": "$35 first bag from May 28 2025 (Fortune/AP May 27 2025; Men's Journal Dec 2025); raised $10 to $45 Apr 9 2026 (AirlineGeeks, TravelPulse, Fortune/AP Apr 8 2026)"
+  },
+  {
+   "say": "Here's the weird part: they did the math first.",
+   "visual": {
+    "type": "statement",
+    "lines": [
+     "THEY DID",
+     "THE MATH"
+    ],
+    "highlight": [
+     "math"
+    ],
+    "scale": 0.11
+   },
+   "source": "Turn; Southwest's Sept 2024 investor presentation (CBS News Texas; Reuters)"
+  },
+  {
+   "say": "{$1.5 billion|One point five billion} a year from bags. But {$1.8 billion|one point eight billion} lost in customers who'd leave.",
+   "visual": {
+    "type": "compare_bars",
+    "title": "Southwest's own math, 2024",
+    "reveal_at": [
+     "$1.5",
+     "$1.8"
+    ],
+    "prefix": "$",
+    "suffix": "B",
+    "decimals": 1,
+    "items": [
+     {
+      "label": "Bag fees",
+      "value": 1.5,
+      "color": "good"
+     },
+     {
+      "label": "Lost customers",
+      "value": 1.8,
+      "color": "bad"
+     }
+    ]
+   },
+   "source": "'as much as $1.5 billion in additional revenue every year ... would cost $1.8 billion in lost market share' (CBS News Texas, from Southwest's investor documents); same figures in Reuters via StreetInsider Mar 2025 and Fortune/AP May 27 2025"
+  },
+  {
+   "say": "Their own CEO said the trade wasn't worth it. They did it anyway.",
+   "visual": {
+    "type": "proof",
+    "kicker": "Southwest CEO Bob Jordan, 2024",
+    "quote": "Our customers put very high value on bags fly free. It's very well known, and the revenue trade wasn't positive either.",
+    "highlight": "the revenue trade wasn't positive",
+    "hl_at": 1.6
+   },
+   "source": "Bob Jordan quote, CBS News Texas (investor day Sept 2024, page updated Mar 11 2025); fees announced Mar 11 2025 (Reuters)"
+  },
+  {
+   "say": "So who still gets a free bag? Southwest credit card holders.",
+   "visual": {
+    "type": "broll",
+    "file": "assets/photos/sw-bags.jpg",
+    "focus": [
+     0.6,
+     0.5
+    ]
+   },
+   "cues": [
+    {
+     "at": "credit",
+     "type": "emoji",
+     "text": "👀",
+     "x": 0.5,
+     "y": 0.64,
+     "w": 0.26,
+     "rot": -6
+    }
+   ],
+   "source": "'The carrier will credit one checked bag for passengers who hold its co-branded credit card' (Reuters Mar 2025); 'all loyalty members and credit card holders can get one for free' (Business Insider via AOL May 30 2025); Rapid Rewards credit card members get one free bag (AirlineGeeks Apr 8 2026)"
+  },
+  {
+   "say": "Bags, the card and loyalty were meant to add {$800 million|eight hundred million} in 2025.",
+   "visual": {
+    "type": "big_number",
+    "value": 800,
+    "prefix": "$",
+    "suffix": "M",
+    "decimals": 0,
+    "color": "good",
+    "caption": "bags + card + loyalty, 2025 plan"
+   },
+   "source": "Jordan: bag fees, credit exploration and loyalty changes expected to contribute $800 million (Business Insider via AOL May 30 2025); new initiatives incremental $800 million EBIT this year (Reuters Mar 2025)"
+  },
+  {
+   "say": "So the fee isn't really about your bag. Which is why",
+   "visual": {
+    "type": "broll",
+    "file": "assets/photos/sw-sfo.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cues": [
+    {
+     "at": "bag",
+     "type": "follow",
+     "x": 0.5,
+     "y": 0.6
+    }
+   ],
+   "source": "Loop line into the hook; point of view based on the card perk and the $800M plan above"
+  }
+ ]
+}

@@ -326,29 +326,45 @@ def render(script_path, out_path):
     # ---- sound: clicks for photos/cutouts, pops for stickers, low hit for big words, quiet whoosh on cuts
     fx = np.zeros_like(voice_track)
 
-    def place(at, name, gain=1.0):
-        i = int(max(0, at) * SR)
-        clip = SFX[name] * SFX_GAIN[name] * gain
-        j = min(len(fx), i + len(clip))
-        if i < len(fx):
-            fx[i:j] += clip[: j - i]
+    # Hudson, Dec 16 2026: "only use each sound effect once". place() only queues; after every scene has
+    # asked, each sound (aliases like impact = synth_hit count as one) plays ONCE: the highest-priority
+    # request wins, ties go to the earliest.
+    queue = []
 
-    def place_peak(at, name, gain=1.0):
+    def place(at, name, gain=1.0, pri=0):
+        queue.append((-pri, at, name, gain))
+
+    def flush():
+        used = set()
+        for _, at, name, gain in sorted(queue):
+            key = id(SFX[name])
+            if key in used:
+                continue
+            used.add(key)
+            if os.environ.get("MIX_DEBUG"):
+                print(f"sfx {name:9s} at {at:5.2f}s")
+            i = int(max(0, at) * SR)
+            clip = SFX[name] * SFX_GAIN[name] * gain
+            j = min(len(fx), i + len(clip))
+            if i < len(fx):
+                fx[i:j] += clip[: j - i]
+
+    def place_peak(at, name, gain=1.0, pri=0):
         """Place a clip so its loudest moment lands on `at` (a cut)."""
-        place(at - SFX_PEAK.get(name, 0.0), name, gain)
+        place(at - SFX_PEAK.get(name, 0.0), name, gain, pri)
 
     real = "synth_hit" in SFX_PEAK
     k_tw = twist_k
     if real:
-        place(0.0, "synth_hit", 0.7)  # synth hit on frame 1, under the headline
+        place(0.0, "synth_hit", 0.7, pri=10)  # synth hit on frame 1, under the headline
     else:
         place(0.0, "impact", 0.55)
     for k, s in enumerate(scenes):
         vt = s["vis"].get("type")
         if k > 0 and real:
             if k == k_tw:
-                place(starts[k] - SFX_PEAK["riser"] - 0.03, "riser", 1.0)  # riser builds into the twist
-                place(starts[k], "glitch", 1.0)
+                place(starts[k] - SFX_PEAK["riser"] - 0.03, "riser", 1.0, pri=10)  # riser builds into the twist
+                place(starts[k], "glitch", 1.0, pri=10)
             elif vt in ("broll", "photo_hook", "photo", "compare_photos"):
                 place_peak(starts[k], "dwhoosh", 1.0)  # movement into a new picture
             else:
@@ -356,9 +372,9 @@ def render(script_path, out_path):
         elif k > 0:
             place(starts[k] - 0.08, "whoosh", 0.35)
         if vt == "photo_hook":
-            place(starts[k] + 0.02, "shutter" if real else "mouse")
+            place(starts[k] + 0.02, "shutter" if real else "mouse", pri=5)
         if vt == "proof" and real:
-            place(starts[k] + 0.0, "shutter", 1.0)  # camera shutter + white flash on the proof card
+            place(starts[k] + 0.0, "shutter", 1.0, pri=9)  # camera shutter + white flash on the proof card
         if vt == "nodes":
             for tt in nodes_cue_times(s["vis"]):
                 place(starts[k] + tt, "mouse", 0.9)
@@ -375,6 +391,7 @@ def render(script_path, out_path):
             place(starts[k] + c["t"], name, g)
             if c["type"] == "follow":
                 place(starts[k] + c["t"] + c.get("click", 0.55), "mouse", 1.0)
+    flush()
     mix = voice_track * 0.95 + fx
     if os.environ.get("MIX_DEBUG"):  # write voice/fx stems next to the output to check SFX levels
         sf.write(os.path.splitext(out_path)[0] + "_voice.wav", voice_track * 0.95, SR)

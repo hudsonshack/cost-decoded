@@ -155,6 +155,26 @@ SFX = {k: f().astype(np.float32) for k, f in {
 SFX_GAIN = {"pop": 0.55, "click": 0.45, "tick": 0.35, "whoosh": 0.35, "impact": 0.6, "kaching": 0.45,
             "ding": 0.4, "type": 0.3, "mouse": 0.85}
 
+# ---- real sound effects (Mixkit, free license; see assets/sfx/CREDITS.md). Dec 16 2026: Hudson asked for the
+# viral-Shorts set: synth hit, metallic riser, dramatic whoosh, camera shutter, click/pop, flash, glitch.
+# They replace the synthesized mouse/pop/impact and add new names. SFX_PEAK = where each clip is loudest,
+# so place_peak() can land that moment exactly on a cut.
+_REAL = {"synth_hit": 0.5, "riser": 0.4, "dwhoosh": 0.32, "shutter": 0.55, "mouse": 0.75, "pop": 0.6,
+         "flash": 0.42, "glitch": 0.38}
+_FILES = {"dwhoosh": "whoosh", "mouse": "click"}
+SFX_PEAK = {}
+for _k, _g in _REAL.items():
+    _p = os.path.join(HERE, "assets", "sfx", _FILES.get(_k, _k) + ".wav")
+    if os.path.exists(_p):
+        import soundfile as _sf
+        _x, _sr = _sf.read(_p, dtype="float32")
+        if _sr != SR:
+            _x = np.interp(np.arange(int(len(_x) * SR / _sr)) * _sr / SR, np.arange(len(_x)), _x).astype(np.float32)
+        SFX[_k], SFX_GAIN[_k] = _x, _g
+        SFX_PEAK[_k] = float(np.argmax(np.convolve(np.abs(_x), np.ones(240) / 240, "same")) / SR)
+if "synth_hit" in SFX:
+    SFX["impact"], SFX_GAIN["impact"] = SFX["synth_hit"], 0.42  # ticker landings and big words
+
 
 # ================================================================ drawing helpers
 def text_center(d, xy, s, f, fill, anchor="mm", stroke=0, stroke_fill=None):

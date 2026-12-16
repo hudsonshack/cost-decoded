@@ -24,7 +24,7 @@ from scipy.signal import resample_poly
 
 from engine_v2 import (HERE, FONT_DIR, FPS, SR, PALETTE, font, ease_out, ease_back, col, fade, tts, SFX, SFX_GAIN,
                        fit_font, sticker, emoji_img, paste_scaled, photo_card, make_background, Particles,
-                       draw_ticker, VISUALS)
+                       draw_ticker, VISUALS, SFX_PEAK)
 
 LIME = (70, 255, 110)
 BLACK_W = "Black" if os.path.exists(f"{FONT_DIR}Inter-Black.otf") else "ExtraBold"
@@ -221,10 +221,53 @@ def music_bed(m, voice, total):
     env = np.convolve(np.abs(voice), np.ones(win) / win, mode="same")
     talk = np.clip(env / (env.max() + 1e-9) * 4, 0, 1)
     mus *= 10 ** (-m.get("duck_db", 4) * talk / 20)
+    if m.get("_lp"):
+        from scipy.signal import butter, sosfilt
+        a, b = (int(x * SR) for x in m["_lp"])
+        muff = sosfilt(butter(4, 350, "low", fs=SR, output="sos"), mus).astype(np.float32) * 1.35
+        mask = np.zeros(n, np.float32)
+        ri, ro = int(0.25 * SR), int(0.08 * SR)  # ease into the muffle, snap back open on the twist
+        mask[a:b] = 1.0
+        mask[a:min(a + ri, b)] = np.linspace(0, 1, min(a + ri, b) - a)
+        mask[b:min(b + ro, n)] = np.linspace(1, 0, min(b + ro, n) - b)
+        mus = mus * (1 - mask) + muff * mask
     fi, fo = int(0.5 * SR), int(0.8 * SR)
     mus[:fi] *= np.linspace(0, 1, fi)
     mus[-fo:] *= np.linspace(1, 0, fo)
     return mus
+
+
+# ---------------------------------------------------------------- twist scene (riser + glitch + lowpass land here)
+TWIST_WORDS = re.compile(r"\b(but|here'?s the (catch|twist|paradox|trick|secret)|the (catch|twist|paradox|secret|real)|"
+                         r"actually|in reality|turns out)\b", re.I)
+
+
+def find_twist(sc_list):
+    """Scene index of the twist: a scene marked "twist": true wins, else the first scene from the 3rd on that
+    starts the turn ("But...", "Here's the catch", "Turns out"...), else the middle scene."""
+    for i, sc in enumerate(sc_list):
+        if sc.get("twist"):
+            return i
+    for i, sc in enumerate(sc_list[2:-1], start=2):
+        if TWIST_WORDS.search(re.sub(r"\{[^|}]*\|([^}]*)\}", r"\1", sc["say"])[:60]):
+            return i
+    return len(sc_list) // 2 if len(sc_list) > 3 else 0
+
+
+def glitch_frame(img, k, rng):
+    """RGB split + sliced offsets for a few frames on the twist cut (k: 1 -> 0)."""
+    r, g, b = img.split()
+    off = int(18 * k)
+    r = r.transform(r.size, Image.AFFINE, (1, 0, off, 0, 1, 0))
+    b = b.transform(b.size, Image.AFFINE, (1, 0, -off, 0, 1, 0))
+    out = Image.merge("RGB", (r, g, b))
+    W, H = out.size
+    for _ in range(int(5 * k) + 1):
+        y0 = rng.randint(0, H - 60)
+        h = rng.randint(20, 90)
+        band = out.crop((0, y0, W, y0 + h))
+        out.paste(band, (rng.randint(-40, 40), y0))
+    return out
 
 
 # ---------------------------------------------------------------- render
@@ -278,6 +321,7 @@ def render(script_path, out_path):
     voice_track = np.concatenate(audio + [np.zeros(int(0.12 * SR), np.float32)])
     total = len(voice_track) / SR
     starts = np.cumsum([0] + [s["dur"] for s in scenes])
+    twist_k = find_twist(spec["scenes"])
 
     # ---- sound: clicks for photos/cutouts, pops for stickers, low hit for big words, quiet whoosh on cuts
     fx = np.zeros_like(voice_track)
@@ -289,13 +333,32 @@ def render(script_path, out_path):
         if i < len(fx):
             fx[i:j] += clip[: j - i]
 
-    place(0.0, "impact", 0.55)
+    def place_peak(at, name, gain=1.0):
+        """Place a clip so its loudest moment lands on `at` (a cut)."""
+        place(at - SFX_PEAK.get(name, 0.0), name, gain)
+
+    real = "synth_hit" in SFX_PEAK
+    k_tw = twist_k
+    if real:
+        place(0.0, "synth_hit", 0.7)  # synth hit on frame 1, under the headline
+    else:
+        place(0.0, "impact", 0.55)
     for k, s in enumerate(scenes):
-        if k > 0:
-            place(starts[k] - 0.08, "whoosh", 0.35)
         vt = s["vis"].get("type")
+        if k > 0 and real:
+            if k == k_tw:
+                place(starts[k] - SFX_PEAK["riser"] - 0.03, "riser", 1.0)  # riser builds into the twist
+                place(starts[k], "glitch", 1.0)
+            elif vt in ("broll", "photo_hook", "photo", "compare_photos"):
+                place_peak(starts[k], "dwhoosh", 1.0)  # movement into a new picture
+            else:
+                place_peak(starts[k], "flash", 1.0)  # quick cut
+        elif k > 0:
+            place(starts[k] - 0.08, "whoosh", 0.35)
         if vt == "photo_hook":
-            place(starts[k] + 0.02, "mouse")
+            place(starts[k] + 0.02, "shutter" if real else "mouse")
+        if vt == "proof" and real:
+            place(starts[k] + 0.0, "shutter", 1.0)  # camera shutter + white flash on the proof card
         if vt == "nodes":
             for tt in nodes_cue_times(s["vis"]):
                 place(starts[k] + tt, "mouse", 0.9)
@@ -313,8 +376,15 @@ def render(script_path, out_path):
             if c["type"] == "follow":
                 place(starts[k] + c["t"] + c.get("click", 0.55), "mouse", 1.0)
     mix = voice_track * 0.95 + fx
+    if os.environ.get("MIX_DEBUG"):  # write voice/fx stems next to the output to check SFX levels
+        sf.write(os.path.splitext(out_path)[0] + "_voice.wav", voice_track * 0.95, SR)
+        sf.write(os.path.splitext(out_path)[0] + "_fx.wav", fx, SR)
     if spec.get("music"):
-        mix = mix + music_bed(spec["music"], voice_track, total)
+        m = dict(spec["music"])
+        if twist_k and "riser" in SFX_PEAK and m.get("lowpass", True):
+            # lowpass "muffle": the beat goes underwater while the riser builds, then opens on the twist
+            m["_lp"] = (max(0.0, starts[twist_k] - SFX_PEAK["riser"] - 0.1), starts[twist_k])
+        mix = mix + music_bed(m, voice_track, total)
     mix = np.clip(mix, -1, 1)
     tmp = tempfile.mkdtemp()
     wav = os.path.join(tmp, "mix.wav")
@@ -408,6 +478,11 @@ def render(script_path, out_path):
         img = bloom(img, W, H)
         if idx > 0 and idx % 3 == 1 and lt < 0.32:
             img = light_leak(img, W, H, lt / 0.32)
+        if "synth_hit" in SFX_PEAK:
+            if vtype == "proof" and lt < 0.16:  # white flash with the camera shutter
+                img = Image.blend(img, Image.new("RGB", (W, H), (255, 255, 255)), 0.75 * (1 - lt / 0.16))
+            if idx == twist_k and idx > 0 and lt < 0.17:  # glitch on the twist cut
+                img = glitch_frame(img, 1 - lt / 0.17, rng)
         d = ImageDraw.Draw(img)
 
         if ticker:

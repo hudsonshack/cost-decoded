@@ -3,3 +3,5 @@ __pycache__/
 out/*.png
 out/*.wav
 out/*.log
+assets/sfx/*.wav
+assets/sfx/.*.mp3

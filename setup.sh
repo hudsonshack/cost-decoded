@@ -8,4 +8,5 @@ for f in kokoro-v1.0.onnx voices-v1.0.bin; do
 done
 cp -n voice_smooth.npy ../models/voice_smooth.npy 2>/dev/null || true
 sudo apt-get install -y -q fonts-inter fonts-noto-color-emoji >/dev/null 2>&1 || true
+python3 assets/sfx/fetch_sfx.py || true
 echo "setup done"

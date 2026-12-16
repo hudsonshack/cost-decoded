@@ -9,8 +9,8 @@
  "playbook": "paradox",
  "ab": "B",
  "cover_ms": 1500,
- "post_slot": "17:00",
- "review_fix": "Dec 11 review: one dollar number + surprising source (020 $20B 1,621; 023 $6.4 BILLION 1,194) and 'you'-money headlines (028, 025) lead; no-number reversals trail (026 at 11 views). So 031 opens on one dollar number in a surprising place ($5 ITEMS AT / DOLLAR TREE) over the full Dollar Tree sign, line 1 is that claim in 10 words, current news (Q3 results Nov 24 2026: about 7,400 multi-price stores, traffic +3.8%), Paradox format (030 Trick), no proof card (030 had one), visual order unlike 029 (archival $1.00 sign, ticker, donut, compare-free).",
+ "post_slot": "12:30",
+ "review_fix": "Weekly playbook (week of Dec 14): uses the DO MORE headline (one dollar number in a surprising place, $5 ITEMS AT / DOLLAR TREE) and runs this week's one test: can a winning headline lift the Paradox format (Paradox median 714 views vs Trick 1,295 over Dec 2-11)? Re-rendered Dec 16 with the new SFX set and the twist marked on scene 5 ('here's the paradox'). Dec 11 review: one dollar number + surprising source (020 $20B 1,621; 023 $6.4 BILLION 1,194) and 'you'-money headlines (028, 025) lead; no-number reversals trail (026 at 11 views). So 031 opens on one dollar number in a surprising place ($5 ITEMS AT / DOLLAR TREE) over the full Dollar Tree sign, line 1 is that claim in 10 words, current news (Q3 results Nov 24 2026: about 7,400 multi-price stores, traffic +3.8%), Paradox format (030 Trick), no proof card (030 had one), visual order unlike 029 (archival $1.00 sign, ticker, donut, compare-free).",
  "title": "Why Is Dollar Tree Not a Dollar Anymore?",
  "description": "Dollar Tree moved its $1 price to $1.25 in 2021 and now sells $3 to $5 items in about 7,400 stores, and its latest quarter brought in more shoppers, not fewer.\n#dollartree #shopping #money #shorts\n\nSources: Dollar Tree Q3 2026 results (Business Wire via Finviz, Nov 24, 2026); The Shelby Report (Nov 25, 2026); Chain Store Age (Nov 24, 2026); Motley Fool (Nov 24, 2026); NPR (Nov 23, 2021); Inc. (Jun 1, 2026); Retail TouchPoints (Mar 17, 2026); Stocktwits (Mar 5, 2026)\nPhotos: JeepersMedia / Mike Mozart (CC BY 2.0, Flickr)",
  "tags": [
@@ -118,7 +118,8 @@
     ],
     "scale": 0.1
    },
-   "source": "Q3 2026 traffic +3.8% (Business Wire release Nov 24 2026; Shelby Report; Motley Fool)"
+   "source": "Q3 2026 traffic +3.8% (Business Wire release Nov 24 2026; Shelby Report; Motley Fool)",
+   "twist": true
   },
   {
    "say": "About {7,400|seventy four hundred} stores now sell the pricier stuff.",

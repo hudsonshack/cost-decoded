@@ -141,5 +141,17 @@ After scheduling, by any route:
 ## Analytics
 Pull last week's numbers from Metricool analytics, and from YouTube Studio's Analytics tab in Chrome for anything Metricool doesn't show (swipe-away rate, retention curve).
 
-## Step 7: Report (Hudson, Dec 3 2026: "Stop sending me updates, just continue to post everyday.")
-Don't message Hudson. No Monday reports, summaries, stale-Studio reminders or cap notices: write the weekly analysis into LEARNINGS.md "Video reviews" and use it to steer the next videos. Keep a Short going out every day. The only exception is one short push notification when Shorts have stopped going out and the run can't fix it (Metricool or YouTube disconnected, a policy notice, every render failing), sent once per problem and logged in LEARNINGS.md. Don't make major formula changes beyond what this runbook already allows.
+## Weekly double-down (Hudson, Dec 16 2026: "every week check what worked and what didn't and create more of what worked")
+Every Monday run, before making anything:
+1. Take every Short published in the last 7 days plus the 7 before it (stats sheet + Metricool). Score traction: views first, then stayed-to-watch %, like rate, subs gained. Compare each to the channel median.
+2. Tag each video by its traits: topic type (fees, shrinkflation, subscriptions, brand reversal, prices, etc.), brand, format (Story / Paradox / Trick), headline style (number / "you" / brand reversal), length, post slot, proof card or not, twist strength.
+3. Write a "Week of <date>" block in LEARNINGS.md "Weekly playbook": top 3 and bottom 3 with the likely reason, and two lists, DO MORE (traits shared by the winners) and DO LESS (traits shared by the losers).
+4. Steer the coming week from it: at least 5 of the next 7 Shorts follow the DO MORE traits (same topic family, format and headline style as the winners, new brands and facts, never a repeat topic), and the other 1 or 2 test one new idea each so the channel keeps learning. Drop anything on DO LESS for at least two weeks.
+5. If a trait has won 2 weeks in a row, add it as a rule in "Nov 13 review". If an old rule keeps losing, note it in the playbook.
+6. Recommendations: if the review points to something outside what this runbook lets the daily run change (the locked look, voice, music, posting frequency, adding TikTok, a paid tool, a series format), send Hudson ONE short message that Monday (see Step 7). Changes the runbook already allows, just make.
+
+## Step 7: Report (Hudson, Dec 3 2026: "Stop sending me updates, just continue to post everyday"; Dec 16: weekly recommendations are welcome)
+Don't send routine updates: no daily notes, summaries, stale-Studio reminders or cap notices. Two exceptions:
+- **Monday recommendations:** when the Weekly double-down finds a recommendation that needs Hudson's OK, send one SendUserMessage (and a push notification) that Monday: 1 line on what worked this week (best video and why), then up to 3 numbered recommendations, each with the reason and what you'd change, asked as yes/no. Under about 90 words, no em dashes, never the word "genuinely". If there's nothing that needs him, send nothing.
+- **Broken posting:** one short push notification when Shorts have stopped going out and the run can't fix it (Metricool or YouTube disconnected, a policy notice, every render failing), sent once per problem and logged in LEARNINGS.md.
+Don't make major formula changes beyond what this runbook already allows.

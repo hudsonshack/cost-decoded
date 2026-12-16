@@ -267,3 +267,6 @@ Takeaways now in the runbook:
   - Today's fix (028, 029): rule 12 on both. 028 YOUR TAP / PAYS APPLE ('you' stake, current lawsuit news); 029 $3 BILLION / IN DOUGH (one number + surprising source).
   - Studio numbers stale since Nov 23: not messaging Hudson (Dec 3 instruction); vidIQ views are the working signal until it refreshes. 026 recheck at 48 h in case its 7 views are a vidIQ lag.
 - 2026-12-03 Hudson: "Stop sending me updates, just continue to post everyday." No more reports or pings (scheduled task prompt + RUNBOOK Step 7 updated). Only a single push if posting stops and a run can't fix it. December's 20 Metricool posts run out on Dec 20 at one a day, so Dec 21-31 will be empty unless he upgrades Metricool or the Mac route runs; runs keep the queue going from Jan 1.
+
+## Weekly playbook
+Written every Monday by the daily run (see RUNBOOK "Weekly double-down"): top 3 / bottom 3 with reasons, DO MORE and DO LESS lists, and what the next week will follow.

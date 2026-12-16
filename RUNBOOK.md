@@ -9,7 +9,7 @@ This file is the standing instruction set for the weekly scheduled run. Follow i
 - **Not allowed:** personalized financial or investment advice ("you should buy..."), stock picks, crypto pumping, politics, tragedies, health claims, anything about real private individuals, reused clips or footage from other creators.
 
 ## Output
-- 1-2 Shorts every day at 12:30 (a second at 18:30 once the Metricool cap allows). Length depends on the format (see the Replication playbook below): Story and Paradox Shorts run 50-90 s, Trick Shorts 25-40 s. Adjust volume and mix to whatever analytics and current trends show gets the most views.
+- **One Short every 2 days (Hudson, Dec 16 2026; overrides every older frequency rule).** Keep the queue filled 2 posts ahead, spaced 2 days apart, alternating 12:30 and 17:00 ET. Never two Shorts on the same day or on back-to-back days. Length depends on the format (see the Replication playbook below): Story and Paradox Shorts run 50-90 s, Trick Shorts 25-40 s. Adjust volume and mix to whatever analytics and current trends show gets the most views.
 - 1 long-form video (6-10 min) a week once Shorts are performing, scheduled Thursday.
 - Formats: rotate the three playbook formats (Story, Paradox, Trick). Never post the same format three days in a row. Rankings (#5 to #1) and timely news angles are fine as long as they follow one of the three structures.
 - Post times: use Metricool `getBestTimeToPostByNetwork` for YouTube once the channel has data; until then 12:30 and 18:30 America/New_York.
@@ -146,7 +146,7 @@ Every Monday run, before making anything:
 1. Take every Short published in the last 7 days plus the 7 before it (stats sheet + Metricool). Score traction: views first, then stayed-to-watch %, like rate, subs gained. Compare each to the channel median.
 2. Tag each video by its traits: topic type (fees, shrinkflation, subscriptions, brand reversal, prices, etc.), brand, format (Story / Paradox / Trick), headline style (number / "you" / brand reversal), length, post slot, proof card or not, twist strength.
 3. Write a "Week of <date>" block in LEARNINGS.md "Weekly playbook": top 3 and bottom 3 with the likely reason, and two lists, DO MORE (traits shared by the winners) and DO LESS (traits shared by the losers).
-4. Steer the coming week from it: at least 5 of the next 7 Shorts follow the DO MORE traits (same topic family, format and headline style as the winners, new brands and facts, never a repeat topic), and the other 1 or 2 test one new idea each so the channel keeps learning. Drop anything on DO LESS for at least two weeks.
+4. Steer the coming week from it: at least 3 of the next 4 Shorts (8 days at one every 2 days) follow the DO MORE traits (same topic family, format and headline style as the winners, new brands and facts, never a repeat topic), and the other one tests one new idea so the channel keeps learning. Drop anything on DO LESS for at least two weeks.
 5. If a trait has won 2 weeks in a row, add it as a rule in "Nov 13 review". If an old rule keeps losing, note it in the playbook.
 6. Recommendations: if the review points to something outside what this runbook lets the daily run change (the locked look, voice, music, posting frequency, adding TikTok, a paid tool, a series format), send Hudson ONE short message that Monday (see Step 7). Changes the runbook already allows, just make.
 

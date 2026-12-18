@@ -1,0 +1,211 @@
+{
+ "format": "short",
+ "speed": 1.1,
+ "music": {
+  "file": "assets/music/empty-street-static.mp3",
+  "db": -22,
+  "duck_db": 4
+ },
+ "playbook": "trick",
+ "ab": "B",
+ "cover_ms": 1500,
+ "post_slot": "17:00",
+ "review_fix": "Weekly playbook (week of Dec 14) DO MORE: Trick format + a headline about the viewer's own money (AI HELPS SET / YOUR BIG MAC) + a current news hook (Reuters report Sept 29 2026, McDonald's denial Oct 1, consumer antitrust suit Oct 2026) on an everyday food brand. Dec 18 review: 030 Southwest and 028 Apple Pay both ended on the brand's trick with a 1.0% like rate, so new rule 13: one viewer takeaway line ('check the app, the store down the road might charge less') right before the loop line. 031's record start (763 views in 1.2 h on $5 ITEMS AT / DOLLAR TREE) says price-you-pay headlines on everyday brands are the strongest current pattern, so the hook is about what YOU pay for a Big Mac. Proof card on this one (Dec 22 Short gets none). About 32 s.",
+ "title": "Does McDonald's Use AI to Price Your Big Mac?",
+ "description": "McDonald's runs an AI pricing engine that recommends menu prices to the owners of its US restaurants, and one factor Reuters saw on its screen was customer willingness to pay in your area; McDonald's says AI does not set prices.\n#mcdonalds #bigmac #money #shorts\n\nSources: Reuters (Sept 29, 2026, via The Star and KSL); GV Wire (Sept 29, 2026); McDonald's, \"Separating Fact from Fiction: AI Does Not Set Prices at McDonald's\" (Oct 1, 2026); AP via ABC News (Oct 7, 2026); Nation's Restaurant News (Oct 2026); Restaurant Dive (Oct 5, 2026); Restaurant Business (Sept 30, 2026)\nPhotos: zigazou76, nayukim, dave_mcmt, Clotee Pridgen Allochuku, pasa47 (CC BY 2.0, Flickr)",
+ "tags": [
+  "mcdonalds ai pricing",
+  "mcdonalds prices",
+  "big mac price",
+  "why is mcdonalds so expensive",
+  "mcdonalds lawsuit",
+  "ai pricing",
+  "business explained"
+ ],
+ "highlight_words": [
+  "ai",
+  "pay",
+  "less"
+ ],
+ "first_comment": "Be honest: would you drive 2 miles to save $1.20 on a Big Mac, or not worth it? 🍔",
+ "scenes": [
+  {
+   "say": "An AI helps set what you pay for a Big Mac.",
+   "visual": {
+    "type": "photo_hook",
+    "file": "assets/photos/mcai-hook.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "pan": 0.0,
+    "lines": [
+     "AI HELPS SET",
+     "YOUR BIG MAC"
+    ],
+    "highlight": [
+     "AI"
+    ],
+    "scale": 0.105,
+    "y": 0.13
+   },
+   "source": "McDonald's AI pricing engine recommends menu prices to franchisees: Reuters Sept 29 2026 ('Inside McDonald's push to have AI price your Big Mac', via The Star Sept 30 and KSL); AP Oct 7 2026 ('AI-enhanced pricing tool' that 'determines the optimal price for menu items'); McDonald's Oct 1 2026 ('pricing recommendation tool', 'a recommendation, not a mandate'). Wording 'helps set' = recommends, consistent with McDonald's own description."
+  },
+  {
+   "say": "Its pricing engine crunches millions of sales a day.",
+   "visual": {
+    "type": "broll",
+    "file": "assets/photos/mc-hook.jpg",
+    "focus": [
+     0.62,
+     0.45
+    ]
+   },
+   "cues": [
+    {
+     "at": "millions",
+     "type": "emoji",
+     "text": "👀",
+     "x": 0.5,
+     "y": 0.66,
+     "w": 0.26,
+     "rot": -6
+    }
+   ],
+   "source": "Reuters Sept 29 2026: engine 'uses machine-learning algorithms to continually analyze data from millions of daily transactions'; Decrypt (Oct 2026) 'AI Pricing Engine Gauges What Customers Will Pay'; Digital Trends Oct 2026"
+  },
+  {
+   "say": "One factor: customer willingness to pay in your area.",
+   "visual": {
+    "type": "statement",
+    "lines": [
+     "WHAT WILL",
+     "YOU PAY?"
+    ],
+    "highlight": [
+     "pay?"
+    ],
+    "scale": 0.11
+   },
+   "source": "Reuters Sept 29 2026: franchisee screenshot reads 'customer willingness to pay in your area'; IBTimes UK Oct 2026 ('Uses AI to Gauge What You Will Pay for a Big Mac'); Decrypt ('Gauges What Customers Will Pay'). McDonald's says the tool does not price by individual willingness to pay and focuses on restaurant-level market dynamics (area-level wording kept)."
+  },
+  {
+   "say": "In Fresno, a Big Mac was {$5.69|five sixty nine}. Two miles away, {$6.89|six eighty nine}. Same burger.",
+   "visual": {
+    "type": "compare_bars",
+    "title": "Big Mac, Fresno, Sept 2026",
+    "reveal_at": [
+     "Fresno",
+     "$6.89"
+    ],
+    "prefix": "$",
+    "suffix": "",
+    "decimals": 2,
+    "items": [
+     {
+      "label": "One store",
+      "value": 5.69,
+      "color": "good"
+     },
+     {
+      "label": "2 mi away",
+      "value": 6.89,
+      "color": "bad"
+     }
+    ]
+   },
+   "source": "Reuters Sept 29 2026 (McDonald's app check in September: company-run Big Mac $5.69 in Fresno vs $6.89 at another company-run store about two miles away; Reuters could not confirm the engine caused the gap); GV Wire Sept 29 2026 ('Why does a Big Mac cost $5.69 at one Fresno location, $6.89 at another')"
+  },
+  {
+   "say": "But here's the catch: McDonald's says AI doesn't set its prices at all.",
+   "twist": true,
+   "visual": {
+    "type": "proof",
+    "kicker": "McDonald's, Oct 2026",
+    "quote": "AI does not set the price of a Big Mac or any other menu item. It does not change prices.",
+    "highlight": "does not set the price",
+    "hl_at": 0.6
+   },
+   "source": "McDonald's corporate page 'Separating Fact from Fiction: AI Does Not Set Prices at McDonald's', dated Oct 1 2026 (verbatim); AP Oct 7 2026 and Dexerto Oct 1 2026 report the denial"
+  },
+  {
+   "say": "Its local owners do. They run {95%|ninety five percent} of its US stores.",
+   "visual": {
+    "type": "big_number",
+    "value": 95,
+    "prefix": "",
+    "suffix": "%",
+    "decimals": 0,
+    "color": "good",
+    "caption": "of 14,000 US stores are franchised"
+   },
+   "source": "McDonald's Oct 1 2026: 'Franchisees independently set menu prices at their restaurants'; AP Oct 7 2026: franchisees 'own and operate 95% of McDonald's 14,000 U.S. stores'; Reuters Sept 29 2026: nearly 14,000 US restaurants; Scripps News Dec 10 2025: 95% of US locations franchised"
+  },
+  {
+   "say": "Now a customer is suing, calling it algorithmic price fixing. McDonald's says that's filled with inaccuracies.",
+   "visual": {
+    "type": "broll",
+    "file": "assets/photos/mc-store.jpg",
+    "focus": [
+     0.45,
+     0.5
+    ]
+   },
+   "cues": [
+    {
+     "at": "suing",
+     "type": "cutout",
+     "file": "assets/cutouts/gavel.png",
+     "x": 0.5,
+     "y": 0.7,
+     "w": 0.7,
+     "rot": -6
+    }
+   ],
+   "source": "AP Oct 7 2026 via ABC News/ABC7: federal suit in Illinois by consumer Michael Thomas calls it 'algorithmic price-fixing aimed at customers who are already stretched thin'; McDonald's says the lawsuit is 'filled with inaccuracies'; Nation's Restaurant News Oct 2026 ('McDonald's now faces a lawsuit over its pricing recommendations'); ClassAction.org Oct 2026. Allegation, with the company's response."
+  },
+  {
+   "say": "So check the app before you order. The store down the road might charge less.",
+   "visual": {
+    "type": "broll",
+    "file": "assets/photos/mc-store2.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cues": [
+    {
+     "at": "less",
+     "type": "emoji",
+     "text": "💸",
+     "x": 0.5,
+     "y": 0.66,
+     "w": 0.26,
+     "rot": -6
+    }
+   ],
+   "source": "Viewer takeaway (rule 13). Reuters found the price gap through the McDonald's mobile app; prices are set store by store by franchisees (McDonald's Oct 1 2026); Restaurant Business Sept 30 2026: three nearby locations price the Big Mac 40 cents apart."
+  },
+  {
+   "say": "Because either way,",
+   "visual": {
+    "type": "broll",
+    "file": "assets/photos/mc-drive.jpg",
+    "focus": [
+     0.75,
+     0.4
+    ]
+   },
+   "cues": [
+    {
+     "at": "either",
+     "type": "follow",
+     "x": 0.5,
+     "y": 0.6
+    }
+   ],
+   "source": "Loop line into the hook"
+  }
+ ]
+}

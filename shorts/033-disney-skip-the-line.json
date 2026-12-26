@@ -1,0 +1,224 @@
+{
+ "format": "short",
+ "speed": 1.05,
+ "music": {
+  "file": "assets/music/empty-street-static.mp3",
+  "db": -22,
+  "duck_db": 4
+ },
+ "playbook": "story",
+ "ab": "B",
+ "cover_ms": 1500,
+ "post_slot": "12:30",
+ "review_fix": "Weekly playbook (week of Dec 21) DO MORE: one plain dollar price on a brand everyone knows ($499 TO SKIP / DISNEY LINES, the 031 Dollar Tree / 029 Domino's pattern) plus this week's news (record Christmas price, sold out). Fixes 032 McDonald's (419 views): its headline had 'your' but no dollar number, and frame 1 didn't show the brand; here the dollar number is the headline and Cinderella Castle fills frame 1. Takeaway line before the loop (rule 13). No proof card (032 and 034 have one).",
+ "title": "Why Does Skipping the Line at Disney Cost $499?",
+ "description": "Disney World's Lightning Lane Premier Pass hit a record $499 per person at Magic Kingdom on Christmas Day 2026, before tax and without a park ticket, and it sold out for 16 days straight.\n#disneyworld #disney #money #shorts\n\nSources: BlogMickey (Dec 4, 22 and 24, 2026); WDW News Today (Oct 30, 2024; Dec 4 and 18, 2026); Pirates & Princesses (Dec 18, 2026); WDW Magazine (Dec 21, 2026); Thrill Data (Dec 25, 2026); TheStreet via AOL (Dec 24, 2026); Disney Tourist Blog (Nov 20, 2026); Disney Food Blog (Oct 30, 2024); CBS News (Aug 2021); The Points Guy (Oct 19, 2021)\nPhotos: ladymugsi, Steve Jurvetson, Orange County Archives (CC BY 2.0, Flickr)",
+ "tags": [
+  "disney world",
+  "lightning lane premier pass",
+  "disney lightning lane cost",
+  "skip the line disney",
+  "magic kingdom prices",
+  "disney world prices",
+  "business explained"
+ ],
+ "highlight_words": [
+  "free",
+  "sold",
+  "january"
+ ],
+ "first_comment": "Be honest: would you pay $499 to skip the lines, or wait it out? 🏰",
+ "scenes": [
+  {
+   "say": "Disney charged {$499|four hundred ninety nine dollars} to skip the lines on Christmas.",
+   "visual": {
+    "type": "photo_hook",
+    "file": "assets/photos/ll-hook.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "pan": 0.0,
+    "lines": [
+     "$499 TO SKIP",
+     "DISNEY LINES"
+    ],
+    "highlight": [
+     "$499"
+    ],
+    "scale": 0.105,
+    "y": 0.13
+   },
+   "source": "Magic Kingdom Lightning Lane Premier Pass, Dec 25 2026: $499 per person before tax (BlogMickey Dec 4; WDWNT Dec 4; Pirates & Princesses Dec 18; WDW Magazine Dec 21)"
+  },
+  {
+   "say": "That's per person, for one park, for one day.",
+   "visual": {
+    "type": "nodes",
+    "center": {
+     "emoji": "🏰",
+     "label": "$499"
+    },
+    "nodes": [
+     {
+      "emoji": "👆",
+      "label": "person",
+      "at": 0.2
+     },
+     {
+      "emoji": "🎢",
+      "label": "park",
+      "at": 0.9
+     },
+     {
+      "emoji": "⏳",
+      "label": "day",
+      "at": 1.6
+     }
+    ]
+   },
+   "source": "WDWNT Dec 4 2026: 'one-time entry to each available Lightning Lane experience in one park for one day'; Pirates & Princesses: '$499 per person, per day'"
+  },
+  {
+   "say": "Add the park ticket, and you're past {$700|seven hundred dollars}.",
+   "visual": {
+    "type": "ticker",
+    "from": 499,
+    "to": 700,
+    "prefix": "$",
+    "suffix": "+",
+    "count_at": 0.25,
+    "count_dur": 1.3,
+    "color": "bad",
+    "label_top": "One person, one day",
+    "lines": [
+     "pass + park ticket"
+    ],
+    "highlight": [
+     "ticket"
+    ]
+   },
+   "source": "Admission not included (WDW Magazine; Pirates & Princesses). Magic Kingdom 1-day peak ticket Dec 24-31 2026: $214 (Disney Tourist Blog Nov 20 2026), earlier peak $209 (TouringPlans); $499 + $209 = $708, + $214 = $713, both before tax"
+  },
+  {
+   "say": "It still sold out, {16|sixteen} days in a row.",
+   "visual": {
+    "type": "statement",
+    "lines": [
+     "SOLD OUT",
+     "16 DAYS"
+    ],
+    "highlight": [
+     "16"
+    ],
+    "scale": 0.12
+   },
+   "source": "Magic Kingdom Premier Pass sold out every date Dec 18-26 (WDWNT, Pirates & Princesses Dec 18; TheStreet Dec 24) and Dec 24-Jan 2 (BlogMickey Dec 24; Thrill Data Dec 25) = Dec 18 to Jan 2 = 16 dates"
+  },
+  {
+   "say": "Here's the twist: skipping the line used to be free.",
+   "twist": true,
+   "visual": {
+    "type": "broll",
+    "file": "assets/photos/dn-hook.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cues": [
+    {
+     "at": "used",
+     "type": "bigword",
+     "text": "FREE",
+     "color": "good"
+    }
+   ],
+   "source": "FastPass 'first introduced in late 1999', 'generally no extra fee' (Wikipedia, Virtual queue systems at Disney Parks); CBS News Aug 2021 'Disney Retires FastPass For New System With Added Cost'; ABC7 Aug 2021 'Disney retires Fastpass, unveils paid Disney Genie+ service'"
+  },
+  {
+   "say": "In {2021|twenty twenty one}, Disney retired FastPass and began charging {$15|fifteen dollars} a day.",
+   "visual": {
+    "type": "big_number",
+    "value": 15,
+    "prefix": "$",
+    "suffix": "",
+    "decimals": 0,
+    "color": "bad",
+    "caption": "a day, from October 2021"
+   },
+   "source": "Genie+ launched Oct 19 2021 at Walt Disney World at $15 per person per day (The Points Guy Oct 19 2021; CinemaBlend Feb 2022; CBS News Aug 2021)"
+  },
+  {
+   "say": "The top pass launched at {$329|three hundred twenty nine dollars}. Two years later, it's {$499|four hundred ninety nine}.",
+   "visual": {
+    "type": "compare_bars",
+    "title": "Magic Kingdom Premier Pass",
+    "reveal_at": [
+     "The",
+     "Two"
+    ],
+    "prefix": "$",
+    "suffix": "",
+    "decimals": 0,
+    "items": [
+     {
+      "label": "Launch day",
+      "value": 329,
+      "color": "text"
+     },
+     {
+      "label": "Christmas",
+      "value": 499,
+      "color": "bad"
+     }
+    ]
+   },
+   "source": "Launch day Oct 30 2024 Magic Kingdom $329 (WDWNT; Disney Food Blog; Laughing Place, all Oct 30 2024). Christmas Day 2026 $499."
+  },
+  {
+   "say": "So check mid January. The same pass drops as low as {$399|three hundred ninety nine dollars}.",
+   "visual": {
+    "type": "broll",
+    "file": "assets/photos/dn-night.jpg",
+    "focus": [
+     0.4,
+     0.5
+    ],
+    "lines": [
+     "MID JANUARY",
+     "FROM $399"
+    ],
+    "highlight": [
+     "$399"
+    ],
+    "hl_color": "good",
+    "scale": 0.1,
+    "y": 0.5,
+    "lines_at": 0.9
+   },
+   "source": "Magic Kingdom $399 on Jan 12 2027, $419-$449 on nearby dates (Thrill Data table Dec 25 2026); BlogMickey Dec 22 and Inside the Magic Dec 22: $399 to $449 for most of Jan 3-12; 'Premier Pass prices vary by park and date' (WDW Magazine)"
+  },
+  {
+   "say": "Because when everyone shows up,",
+   "visual": {
+    "type": "broll",
+    "file": "assets/photos/dn-1950s-castle.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "archival": true
+   },
+   "cues": [
+    {
+     "at": "everyone",
+     "type": "follow",
+     "x": 0.5,
+     "y": 0.6
+    }
+   ],
+   "source": "Loop line into the hook"
+  }
+ ]
+}

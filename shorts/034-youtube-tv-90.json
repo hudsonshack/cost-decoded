@@ -1,0 +1,210 @@
+{
+ "format": "short",
+ "speed": 1.05,
+ "music": {
+  "file": "assets/music/empty-street-static.mp3",
+  "db": -22,
+  "duck_db": 4
+ },
+ "playbook": "paradox",
+ "ab": "B",
+ "cover_ms": 1500,
+ "post_slot": "17:00",
+ "review_fix": "Weekly playbook (week of Dec 21) DO MORE: one plain dollar price on the viewer's own bill (YOUTUBE TV / IS NOW $90) with a deadline this week (existing subscribers pay it from Jan 6). Fixes 032's no-number headline. The irony twist (YouTube fought Disney for raising prices, then raised its own) replaces 032's company-denial twist, which cooled the claim. Takeaway (cheaper plans didn't change) before the loop, rule 13. Proof card: YouTube's own Oct 2025 blog line.",
+ "title": "Why Does YouTube TV Cost $90 a Month Now?",
+ "description": "YouTube TV's base plan went from $82.99 to $89.99 on December 3, its sixth increase since launching at $35, and existing subscribers pay the new price from January 6, 2027.\n#youtubetv #streaming #money #shorts\n\nSources: NewscastStudio (Dec 3, 2026); Neowin (Dec 3, 2026); gHacks (Dec 4, 2026); Digital Trends (Dec 4, 2026); Dexerto (Dec 3, 2026); Gadget Review (Dec 7, 2026); BGR (Nov 22, 2026); YouTube Official Blog (Oct 23 to Nov 14, 2025); Fox Business (Oct 31, 2025); Android Central (Nov 19, 2025)\nPhotos: rawpixel (CC0, TV screen replaced with our own graphic); bfishadow, nan palmero, digitalphotographyhobbyist (CC BY 2.0, Flickr)",
+ "tags": [
+  "youtube tv price increase",
+  "youtube tv",
+  "youtube tv $89.99",
+  "why is youtube tv so expensive",
+  "cord cutting",
+  "streaming prices",
+  "business explained"
+ ],
+ "highlight_words": [
+  "anyway",
+  "raise",
+  "cheaper"
+ ],
+ "first_comment": "Be honest: keep YouTube TV at $90, or cancel it? 📺",
+ "scenes": [
+  {
+   "say": "YouTube TV now costs {$90|ninety dollars} a month.",
+   "visual": {
+    "type": "photo_hook",
+    "file": "assets/photos/ytv-hook.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "pan": 0.0,
+    "lines": [
+     "YOUTUBE TV",
+     "IS NOW $90"
+    ],
+    "highlight": [
+     "$90"
+    ],
+    "scale": 0.115,
+    "y": 0.13
+   },
+   "source": "Base plan $82.99 -> $89.99 (NewscastStudio Dec 3 2026; Neowin; gHacks; Digital Trends; Dexerto). $89.99 rounded to $90; exact price in the description."
+  },
+  {
+   "say": "It launched at {$35|thirty five}, as the cheap way out of cable.",
+   "visual": {
+    "type": "broll",
+    "file": "assets/photos/ytv-cash.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cues": [
+    {
+     "at": "$35",
+     "type": "bigword",
+     "text": "$35",
+     "color": "text"
+    }
+   ],
+   "source": "2017 launch at $35 (NewscastStudio; BGR Nov 22 2026; Gadget Review); 'launched as a cheaper alternative to cable' (gHacks Dec 4 2026)"
+  },
+  {
+   "say": "Six price hikes later, it's up {157%|a hundred fifty seven percent}.",
+   "visual": {
+    "type": "ticker",
+    "from": 35,
+    "to": 90,
+    "prefix": "$",
+    "count_at": 0.05,
+    "count_dur": 1.6,
+    "color": "bad",
+    "label_top": "YouTube TV, a month",
+    "lines": [
+     "6 price hikes"
+    ],
+    "highlight": [
+     "6"
+    ]
+   },
+   "source": "NewscastStudio Dec 3 2026: 'the sixth price increase since the service launched in 2017', total rise 'approximately 157%'; Gadget Review Dec 7 2026 '157%'. (89.99/35 = 2.571)"
+  },
+  {
+   "say": "Last year, YouTube blamed Disney for trying to raise your bill.",
+   "visual": {
+    "type": "proof",
+    "kicker": "YouTube blog, Oct 2025",
+    "quote": "Disney is proposing costly economic terms that would raise prices on YouTube TV customers...",
+    "highlight": "would raise prices",
+    "hl_at": 0.7
+   },
+   "source": "YouTube Official Blog, Oct 23 2025 (blog.youtube/inside-youtube/disney-youtube-tv), verbatim, sentence continues; Fox Business Oct 31 2025 reports the same statement"
+  },
+  {
+   "say": "ESPN and ABC went dark on it for two weeks.",
+   "visual": {
+    "type": "statement",
+    "lines": [
+     "ESPN + ABC",
+     "WENT DARK"
+    ],
+    "highlight": [
+     "dark"
+    ],
+    "scale": 0.105
+   },
+   "source": "Dark Oct 30 2025, deal Nov 14 2025 (YouTube blog; Fox Business); '15-day blackout' (Android Central Nov 19 2025)"
+  },
+  {
+   "say": "Then they made a deal. And a year later, your price went up anyway.",
+   "twist": true,
+   "visual": {
+    "type": "broll",
+    "file": "assets/photos/nf-room.jpg",
+    "focus": [
+     0.12,
+     0.45
+    ]
+   },
+   "cues": [
+    {
+     "at": "up",
+     "type": "bigword",
+     "text": "+$7",
+     "color": "bad"
+    }
+   ],
+   "source": "Deal Nov 14 2025 (YouTube blog); +$7 announced Dec 3 2026. YouTube's stated reason: 'to support the rising costs of content' (spokesperson to Variety, via Neowin, Dexerto). Sequence only; no claim that the Disney deal alone caused it."
+  },
+  {
+   "say": "Only the full plan went up. Sports is still {$65|sixty five}. Entertainment, {$55|fifty five}.",
+   "visual": {
+    "type": "compare_bars",
+    "title": "YouTube TV plans, a month",
+    "reveal_at": [
+     "Only",
+     "Sports",
+     "Entertainment"
+    ],
+    "prefix": "$",
+    "suffix": "",
+    "decimals": 0,
+    "items": [
+     {
+      "label": "Full plan",
+      "value": 90,
+      "color": "bad"
+     },
+     {
+      "label": "Sports",
+      "value": 65,
+      "color": "good"
+     },
+     {
+      "label": "Ent. plan",
+      "value": 55,
+      "color": "good"
+     }
+    ]
+   },
+   "source": "Genre plans unchanged: Sports $64.99, Entertainment $54.99 (NewscastStudio Dec 3 2026; Neowin; BGR Nov 2026; Digital Trends)"
+  },
+  {
+   "say": "If you have it, the new price starts {January 6|January sixth}. So check your plan first,",
+   "visual": {
+    "type": "statement",
+    "lines": [
+     "CHECK BY",
+     "JANUARY 6"
+    ],
+    "highlight": [
+     "6"
+    ],
+    "scale": 0.11
+   },
+   "source": "Existing subscribers: first billing cycle on or after Jan 6 2027 (NewscastStudio; Neowin; Gadget Review; TalkAndroid)"
+  },
+  {
+   "say": "because on autopay,",
+   "visual": {
+    "type": "broll",
+    "file": "assets/photos/dollars.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cues": [
+    {
+     "at": "because",
+     "type": "follow",
+     "x": 0.5,
+     "y": 0.6
+    }
+   ],
+   "source": "Loop line into the hook"
+  }
+ ]
+}

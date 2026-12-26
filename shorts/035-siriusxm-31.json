@@ -1,0 +1,238 @@
+{
+ "format": "short",
+ "speed": 1.1,
+ "music": {
+  "file": "assets/music/empty-street-static.mp3",
+  "db": -22,
+  "duck_db": 4
+ },
+ "playbook": "trick",
+ "ab": "B",
+ "cover_ms": 1500,
+ "post_slot": "12:30",
+ "review_fix": "Weekly playbook (week of Dec 21) DO MORE: brand + one plain price in the headline (SIRIUSXM / HITS $31, the 031 / 034 pattern), a price that changes within two weeks (Jan 12), an everyday bill. Fixes 032: dollar number in the headline and the brand named on frame 1 over the exact object (a car's RADIO knob). Format Trick (after Story 033 and Paradox 034), rule 13 takeaway before the loop, no proof card (no-proof videos have led two weeks running).",
+ "title": "How Much Does SiriusXM Really Cost Now?",
+ "description": "SiriusXM's All Access car plan goes from $25.99 to $26.99 on January 12, 2027, plus a $4.49 music royalty fee, yet the company makes about $15 a month per subscriber on average.\n#siriusxm #cars #money #shorts\n\nSources: SiriusXM U.S. Music Royalty Fee chart (Nov 2026); Parade via Yahoo Finance (Dec 14, 2026); Cord Cutters News (Dec 16, 2026); TechCity (Dec 17, 2026); ThePricer (Dec 12, 2026); Sirius XM Q3 2026 results, SEC Form 8-K and 10-Q (Oct 29, 2026); New York Attorney General (Nov 22, 2024); The Drive (Nov 24, 2024); Renood (Sept 8, 2026); LowerMySubs (Feb 24, 2026); CarTipsDaily (Jun 21, 2026)\nPhotos: Erik Mclean, Tom Fisk, Brecht Corbeel, Liliana Drew, MART PRODUCTION, Gustavo Fring, Alex Moliski (Pexels). Prices are before tax.",
+ "tags": [
+  "siriusxm price increase",
+  "siriusxm",
+  "how much is siriusxm",
+  "siriusxm cost",
+  "siriusxm deal",
+  "satellite radio",
+  "business explained"
+ ],
+ "highlight_words": [
+  "trick",
+  "leaving",
+  "before"
+ ],
+ "first_comment": "Be honest: what do you pay for SiriusXM, full price or a deal? 📻",
+ "scenes": [
+  {
+   "say": "SiriusXM is about to cost {$31|thirty one dollars} a month.",
+   "visual": {
+    "type": "photo_hook",
+    "file": "assets/photos/sx-hook.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "pan": 0.0,
+    "lines": [
+     "SIRIUSXM",
+     "HITS $31"
+    ],
+    "highlight": [
+     "$31"
+    ],
+    "scale": 0.13,
+    "y": 0.13
+   },
+   "source": "All Access (car + app) $26.99 from Jan 12 2027 (Parade/Yahoo Dec 14; Cord Cutters News Dec 16; TechCity Dec 17, citing SiriusXM offer page 'Effective 1/12/27 $26.99/mo'; ThePricer) + $4.49 U.S. Music Royalty Fee (SiriusXM MRF chart PDF) = $31.48 before tax"
+  },
+  {
+   "say": "That's {$27|twenty seven} for All Access, plus a {$4.49|four forty nine} music fee.",
+   "visual": {
+    "type": "nodes",
+    "center": {
+     "emoji": "📻",
+     "label": "$31"
+    },
+    "nodes": [
+     {
+      "emoji": "🚗",
+      "label": "$27 plan",
+      "at": 0.2
+     },
+     {
+      "emoji": "🎵",
+      "label": "$4.49 fee",
+      "at": 1.7
+     }
+    ]
+   },
+   "source": "$26.99 rounded; MRF All Access 4.33 -> 4.49 as of Jan 12 2027 (SiriusXM PDF, FINAL-11-12-26-MRF-Chart-2027-Price-Increase)"
+  },
+  {
+   "say": "It hooks you with three months for {$1|one dollar}.",
+   "visual": {
+    "type": "broll",
+    "file": "assets/photos/sx-cars.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cues": [
+    {
+     "at": "three",
+     "type": "bigword",
+     "text": "$1",
+     "color": "good"
+    }
+   ],
+   "source": "New-customer offer: $1 total for three months (ThePricer Dec 12 2026; Budget Seniors Dec 25 2026; Renood Sept 2026)"
+  },
+  {
+   "say": "But here's the trick. On average, it collects just {$15|fifteen dollars} a month per subscriber.",
+   "twist": true,
+   "visual": {
+    "type": "compare_bars",
+    "title": "SiriusXM, a month",
+    "reveal_at": [
+     "But",
+     "average"
+    ],
+    "prefix": "$",
+    "suffix": "",
+    "decimals": 0,
+    "items": [
+     {
+      "label": "Full price",
+      "value": 31,
+      "color": "bad"
+     },
+     {
+      "label": "Average",
+      "value": 15,
+      "color": "good"
+     }
+    ]
+   },
+   "source": "SiriusXM ARPU $15.18 in Q3 2026 (8-K Oct 29 2026); 10-Q glossary: subscriber revenue (excl. connected vehicle) + advertising revenue, per month, per average subscriber"
+  },
+  {
+   "say": "Same satellites. Very different bills.",
+   "visual": {
+    "type": "broll",
+    "file": "assets/photos/sx-sat.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "source": "Inference from full price vs ARPU"
+  },
+  {
+   "say": "Some people pick cheaper plans. Others just say they're leaving.",
+   "visual": {
+    "type": "broll",
+    "file": "assets/photos/sx-phone.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cues": [
+    {
+     "at": "Others",
+     "type": "emoji",
+     "text": "👋",
+     "x": 0.5,
+     "y": 0.6,
+     "w": 0.28,
+     "rot": -6
+    }
+   ],
+   "source": "All Music $11.99 (ThePricer, Budget Seniors, Renood); retention offers below"
+  },
+  {
+   "say": "New York's attorney general found agents pitching up to five offers to people canceling.",
+   "visual": {
+    "type": "broll",
+    "file": "assets/photos/sx-headset.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "lines": [
+     "UP TO",
+     "5 OFFERS"
+    ],
+    "highlight": [
+     "5"
+    ],
+    "scale": 0.12,
+    "y": 0.3,
+    "lines_at": 1.6
+   },
+   "source": "NY AG press release Nov 22 2024 ('as many as five retention offers'); The Drive Nov 24 2024"
+  },
+  {
+   "say": "Some report paying just {$5|five dollars} a month.",
+   "visual": {
+    "type": "big_number",
+    "value": 5,
+    "prefix": "$",
+    "suffix": "",
+    "decimals": 0,
+    "color": "good",
+    "caption": "reported deals + fees"
+   },
+   "source": "User-reported retention deals ~$5/mo for 12 months: Renood Sept 2026, LowerMySubs Feb 2026, CarTipsDaily Jun 2026 ($4.99, 24 months)"
+  },
+  {
+   "say": "The new price starts {January 12|January twelfth}. So check your bill before then,",
+   "visual": {
+    "type": "broll",
+    "file": "assets/photos/sx-screen.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "lines": [
+     "CHECK BEFORE",
+     "JANUARY 12"
+    ],
+    "highlight": [
+     "12"
+    ],
+    "scale": 0.1,
+    "y": 0.3,
+    "lines_at": 0.9
+   },
+   "source": "Applies to existing subscriptions renewing at full price on or after Jan 12 2027 (Cord Cutters News; Yahoo; TechCity)"
+  },
+  {
+   "say": "because if you never ask,",
+   "visual": {
+    "type": "broll",
+    "file": "assets/photos/sx-key.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cues": [
+    {
+     "at": "because",
+     "type": "follow",
+     "x": 0.5,
+     "y": 0.6
+    }
+   ],
+   "source": "Loop line into the hook"
+  }
+ ]
+}

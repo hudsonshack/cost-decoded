@@ -1,0 +1,220 @@
+{
+ "format": "short",
+ "speed": 1.05,
+ "music": {
+  "file": "assets/music/empty-street-static.mp3",
+  "db": -22,
+  "duck_db": 4
+ },
+ "playbook": "story",
+ "ab": "B",
+ "cover_ms": 1500,
+ "post_slot": "17:00",
+ "review_fix": "Weekly playbook (week of Dec 28): the planned New Year test (home gym / January sign-up angle) using the DO MORE headline shape, brand + one plain price (PELOTON IS / $50 A MONTH), brand named on frame 1 over an indoor bike. The money split (memberships vs bikes) is a chart after the hook, not the headline (rules 11 and 12). Viewer takeaway line (add $600 a year) before the loop because likes on 030-033 slid under 1%. No proof card.",
+ "title": "Why Does a Peloton Cost $50 a Month?",
+ "description": "Peloton's bikes and treadmills made $90 million in gross profit last fiscal year, while its memberships made $1.2 billion, and the All-Access plan is now $49.99 a month on top of the bike.\n#peloton #fitness #money #shorts\n\nSources: Peloton FY2026 Form 10-K (year ended June 30, 2026); Peloton Q1 FY2027 results (Nov 2026); Peloton membership and bike pages (Dec 2026); Retail Dive (Oct 1, 2025); CBS News (Oct 1, 2025); The Clip Out (Oct 1, 2025); NBC News (2022); Pelo Buddy (Dec 9, 2026)\nPhotos: SuperEVG, Dishant Babariya, khezez, Edu Maciel, Beyza Koeken (Pexels). Bikes shown are generic indoor bikes. Prices are before tax.",
+ "tags": [
+  "peloton",
+  "how does peloton make money",
+  "peloton membership cost",
+  "is peloton worth it",
+  "peloton all access membership",
+  "home gym",
+  "business explained"
+ ],
+ "highlight_words": [
+  "twist",
+  "membership",
+  "used"
+ ],
+ "first_comment": "Be honest: Peloton at $50 a month, or a regular gym? 🚴",
+ "scenes": [
+  {
+   "say": "A Peloton costs {$50|fifty dollars} a month after you buy it.",
+   "visual": {
+    "type": "photo_hook",
+    "file": "assets/photos/pl-hook.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "pan": 0.0,
+    "lines": [
+     "PELOTON IS",
+     "$50 A MONTH"
+    ],
+    "highlight": [
+     "$50"
+    ],
+    "scale": 0.115,
+    "y": 0.13
+   },
+   "source": "All-Access $49.99/mo: Peloton membership page (Dec 28 2026), Retail Dive, CBS (Oct 1 2025), Pelo Buddy Dec 9 2026"
+  },
+  {
+   "say": "The bike itself lists for about {$1,700|seventeen hundred}.",
+   "visual": {
+    "type": "broll",
+    "file": "assets/photos/pl-bikes.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "lines": [
+     "THE BIKE",
+     "$1,695"
+    ],
+    "highlight": [
+     "$1,695"
+    ],
+    "scale": 0.12,
+    "y": 0.14,
+    "lines_at": 0.3
+   },
+   "source": "Cross Training Bike $1,695 (CBS Oct 2025; onepeloton.com/used-bikes Dec 2026; holiday sale $1,395 through Dec 29)"
+  },
+  {
+   "say": "In {2022|twenty twenty two}, that monthly fee was {$39|thirty nine}. Two price hikes later, it's {$50|fifty}.",
+   "visual": {
+    "type": "ticker",
+    "from": 39,
+    "to": 50,
+    "prefix": "$",
+    "count_at": 2.6,
+    "count_dur": 1.4,
+    "color": "bad",
+    "label_top": "Peloton, a month",
+    "lines": [
+     "2 price hikes"
+    ],
+    "highlight": [
+     "2"
+    ]
+   },
+   "source": "$39 to $44 on June 1 2022 (NBC); $44 to $49.99 Oct 2025 (CBS, Retail Dive, Clip Out)"
+  },
+  {
+   "say": "But the bike isn't the real business.",
+   "twist": true,
+   "visual": {
+    "type": "broll",
+    "file": "assets/photos/pl-row.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "source": "Gross profit split, next scene"
+  },
+  {
+   "say": "Equipment made {$90 million|ninety million} in gross profit last year. Memberships made {$1.2 billion|one point two billion}.",
+   "visual": {
+    "type": "compare_bars",
+    "title": "Peloton gross profit",
+    "reveal_at": [
+     "Equipment",
+     "Memberships"
+    ],
+    "prefix": "$",
+    "suffix": "M",
+    "decimals": 0,
+    "items": [
+     {
+      "label": "Equipment",
+      "value": 90,
+      "color": "text"
+     },
+     {
+      "label": "Memberships",
+      "value": 1196,
+      "color": "good"
+     }
+    ]
+   },
+   "source": "FY2026 10-K: Connected Fitness Products gross profit $90.4M; Subscription gross profit $1,196.3M"
+  },
+  {
+   "say": "It lost about {250,000|two hundred fifty thousand} subscribers last year.",
+   "visual": {
+    "type": "statement",
+    "lines": [
+     "250,000",
+     "GONE"
+    ],
+    "highlight": [
+     "gone"
+    ],
+    "scale": 0.14
+   },
+   "source": "10-K: ending paid Connected Fitness subs 2.800M to 2.553M in FY2026 (-247K net)"
+  },
+  {
+   "say": "Membership sales didn't even drop.",
+   "visual": {
+    "type": "big_number",
+    "value": 1.7,
+    "prefix": "$",
+    "suffix": "B",
+    "decimals": 1,
+    "color": "good",
+    "caption": "same as the year before"
+   },
+   "source": "10-K: subscription revenue $1,673.7M (FY2025) to $1,675.6M (FY2026)"
+  },
+  {
+   "say": "You can ride without paying monthly, but you lose the classes.",
+   "visual": {
+    "type": "broll",
+    "file": "assets/photos/pl-pedals.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "lines": [
+     "NO MONTHLY FEE",
+     "NO CLASSES"
+    ],
+    "highlight": [
+     "classes"
+    ],
+    "scale": 0.09,
+    "y": 0.16,
+    "lines_at": 1.0
+   },
+   "source": "Peloton membership FAQ Dec 2026: can still ride with real-time stats, no classes or saved history"
+  },
+  {
+   "say": "So before a New Year deal, add {$600|six hundred dollars} a year,",
+   "visual": {
+    "type": "big_number",
+    "value": 600,
+    "prefix": "$",
+    "suffix": "",
+    "decimals": 0,
+    "color": "bad",
+    "caption": "a year, plus the bike"
+   },
+   "source": "$49.99 x 12 = $599.88"
+  },
+  {
+   "say": "because no matter the sale price,",
+   "visual": {
+    "type": "broll",
+    "file": "assets/photos/pl-newyear.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cues": [
+    {
+     "at": "because",
+     "type": "follow",
+     "x": 0.5,
+     "y": 0.56
+    }
+   ],
+   "source": "Loop line into the hook"
+  }
+ ]
+}
